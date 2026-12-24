@@ -1,0 +1,30 @@
+# Nunca subir claves
+.env
+.env.*
+!.env.example
+
+node_modules/
+web/dist/
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+eval/.ultima-medicion.json
+
+# Textos descargados y modelos
+data/
+models/
+
+*.db
+*.sqlite3
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

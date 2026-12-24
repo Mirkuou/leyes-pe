@@ -1,0 +1,849 @@
+[
+ {
+  "expediente": "00018-2025-PI/TC",
+  "acumulados": [],
+  "numero": "167/2026",
+  "fecha": "2026-07-26",
+  "url": "https://www.tc.gob.pe/jurisprudencia/2026/00018-2025-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "635",
+    "articulo": "283-A",
+    "efecto": "anulado",
+    "detalle": "Castigaba la colaboración con el entorpecimiento de servicios públicos. Ya no es delito por este artículo."
+   },
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "635",
+    "articulo": "315-B",
+    "efecto": "anulado",
+    "detalle": "Castigaba la colaboración con los disturbios. Ya no es delito por este artículo."
+   }
+  ]
+ },
+ {
+  "expediente": "00014-2025-PI/TC",
+  "acumulados": [
+   "00008-2025-PI/TC",
+   "00012-2025-PI/TC",
+   "00023-2025-PI/TC"
+  ],
+  "numero": "2/2026",
+  "fecha": "2026-01-23",
+  "url": "https://www.tc.gob.pe/jurisprudencia/2026/00014-2025-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "635",
+    "articulo": "20",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la excepción del inciso 2 que permitía procesar como adultos a los adolescentes de 16 y 17 años. La edad mínima para responder penalmente como adulto es de 18 años; a los menores los juzga el sistema penal juvenil (Decreto Legislativo 1348), y los procesos abiertos como adultos se archivan."
+   },
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "635",
+    "articulo": "22",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló las palabras «entre dieciséis y»: la edad mínima para responder penalmente como adulto es de 18 años."
+   },
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "1348",
+    "articulo": "I",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la frase que sometía a los adolescentes de 16 y 17 años a la responsabilidad penal ordinaria por ciertos delitos. Los juzga siempre el sistema penal juvenil."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "003-2021-JUS",
+    "articulo": "IV",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la edad de «dieciséis» años: donde la ley la puso se lee dieciocho."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "003-2021-JUS",
+    "articulo": "11",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la edad de «dieciséis» años: donde la ley la puso se lee dieciocho."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "003-2021-JUS",
+    "articulo": "71",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la edad de «dieciséis» años: donde la ley la puso se lee dieciocho."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "003-2021-JUS",
+    "articulo": "71-A",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la edad de «dieciséis» años: donde la ley la puso se lee dieciocho."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "003-2021-JUS",
+    "articulo": "71-B",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la edad de «dieciséis» años: donde la ley la puso se lee dieciocho."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "003-2021-JUS",
+    "articulo": "71-C",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la edad de «dieciséis» años: donde la ley la puso se lee dieciocho."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "003-2021-JUS",
+    "articulo": "71-D",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la edad de «dieciséis» años: donde la ley la puso se lee dieciocho."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "004-2018-JUS",
+    "articulo": "4-A",
+    "efecto": "anulado",
+    "detalle": "Sometía a la justicia penal ordinaria a los adolescentes de 16 y 17 años; los juzga el sistema penal juvenil."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "015-2003-JUS",
+    "articulo": "5-A",
+    "efecto": "anulado",
+    "detalle": "Cayó con todo el Decreto Supremo 022-2025-JUS, que adaptaba las cárceles a internos de 16 y 17 años."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "015-2003-JUS",
+    "articulo": "48-A",
+    "efecto": "anulado",
+    "detalle": "Cayó con todo el Decreto Supremo 022-2025-JUS, que adaptaba las cárceles a internos de 16 y 17 años."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "015-2003-JUS",
+    "articulo": "5",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló el Decreto Supremo 022-2025-JUS, que dio a este artículo la redacción que se lee. La sentencia no dice qué texto la reemplaza."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "015-2003-JUS",
+    "articulo": "33",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló el Decreto Supremo 022-2025-JUS, que dio a este artículo la redacción que se lee. La sentencia no dice qué texto la reemplaza."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "015-2003-JUS",
+    "articulo": "49",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló el Decreto Supremo 022-2025-JUS, que dio a este artículo la redacción que se lee. La sentencia no dice qué texto la reemplaza."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "015-2003-JUS",
+    "articulo": "97",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló el Decreto Supremo 022-2025-JUS, que dio a este artículo la redacción que se lee. La sentencia no dice qué texto la reemplaza."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "015-2003-JUS",
+    "articulo": "98",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló el Decreto Supremo 022-2025-JUS, que dio a este artículo la redacción que se lee. La sentencia no dice qué texto la reemplaza."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "015-2003-JUS",
+    "articulo": "117",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló el Decreto Supremo 022-2025-JUS, que dio a este artículo la redacción que se lee. La sentencia no dice qué texto la reemplaza."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "015-2003-JUS",
+    "articulo": "138",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló el Decreto Supremo 022-2025-JUS, que dio a este artículo la redacción que se lee. La sentencia no dice qué texto la reemplaza."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "015-2003-JUS",
+    "articulo": "11",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló lo que el Decreto Supremo 022-2025-JUS había añadido a este artículo sobre internos de 16 y 17 años. El resto sigue igual."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "015-2003-JUS",
+    "articulo": "32",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló lo que el Decreto Supremo 022-2025-JUS había añadido a este artículo sobre internos de 16 y 17 años. El resto sigue igual."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "015-2003-JUS",
+    "articulo": "159",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló lo que el Decreto Supremo 022-2025-JUS había añadido a este artículo sobre internos de 16 y 17 años. El resto sigue igual."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "015-2003-JUS",
+    "articulo": "234",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló lo que el Decreto Supremo 022-2025-JUS había añadido a este artículo sobre internos de 16 y 17 años. El resto sigue igual."
+   }
+  ]
+ },
+ {
+  "expediente": "00006-2024-PI/TC",
+  "acumulados": [
+   "00014-2024-PI/TC"
+  ],
+  "numero": "150/2025",
+  "fecha": "2025-08-09",
+  "url": "https://www.tc.gob.pe/jurisprudencia/2025/00006-2024-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "957",
+    "articulo": "IV",
+    "efecto": "interpretado",
+    "detalle": "Las reglas de la Ley 32130 sobre la investigación preliminar valen si se leen así: la Policía investiga, pero el Ministerio Público conduce desde el inicio, dispone abrir la investigación y puede dar valor, devolver o descartar el informe policial."
+   },
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "957",
+    "articulo": "60",
+    "efecto": "interpretado",
+    "detalle": "Las reglas de la Ley 32130 sobre la investigación preliminar valen si se leen así: la Policía investiga, pero el Ministerio Público conduce desde el inicio, dispone abrir la investigación y puede dar valor, devolver o descartar el informe policial."
+   },
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "957",
+    "articulo": "61",
+    "efecto": "interpretado",
+    "detalle": "Las reglas de la Ley 32130 sobre la investigación preliminar valen si se leen así: la Policía investiga, pero el Ministerio Público conduce desde el inicio, dispone abrir la investigación y puede dar valor, devolver o descartar el informe policial."
+   },
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "957",
+    "articulo": "65",
+    "efecto": "interpretado",
+    "detalle": "Las reglas de la Ley 32130 sobre la investigación preliminar valen si se leen así: la Policía investiga, pero el Ministerio Público conduce desde el inicio, dispone abrir la investigación y puede dar valor, devolver o descartar el informe policial."
+   },
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "957",
+    "articulo": "67",
+    "efecto": "interpretado",
+    "detalle": "Las reglas de la Ley 32130 sobre la investigación preliminar valen si se leen así: la Policía investiga, pero el Ministerio Público conduce desde el inicio, dispone abrir la investigación y puede dar valor, devolver o descartar el informe policial."
+   },
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "957",
+    "articulo": "68",
+    "efecto": "interpretado",
+    "detalle": "Las reglas de la Ley 32130 sobre la investigación preliminar valen si se leen así: la Policía investiga, pero el Ministerio Público conduce desde el inicio, dispone abrir la investigación y puede dar valor, devolver o descartar el informe policial."
+   },
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "957",
+    "articulo": "321",
+    "efecto": "interpretado",
+    "detalle": "Las reglas de la Ley 32130 sobre la investigación preliminar valen si se leen así: la Policía investiga, pero el Ministerio Público conduce desde el inicio, dispone abrir la investigación y puede dar valor, devolver o descartar el informe policial."
+   },
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "957",
+    "articulo": "322",
+    "efecto": "interpretado",
+    "detalle": "Las reglas de la Ley 32130 sobre la investigación preliminar valen si se leen así: la Policía investiga, pero el Ministerio Público conduce desde el inicio, dispone abrir la investigación y puede dar valor, devolver o descartar el informe policial."
+   },
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "957",
+    "articulo": "330",
+    "efecto": "interpretado",
+    "detalle": "Las reglas de la Ley 32130 sobre la investigación preliminar valen si se leen así: la Policía investiga, pero el Ministerio Público conduce desde el inicio, dispone abrir la investigación y puede dar valor, devolver o descartar el informe policial."
+   },
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "957",
+    "articulo": "331",
+    "efecto": "interpretado",
+    "detalle": "Las reglas de la Ley 32130 sobre la investigación preliminar valen si se leen así: la Policía investiga, pero el Ministerio Público conduce desde el inicio, dispone abrir la investigación y puede dar valor, devolver o descartar el informe policial."
+   },
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "957",
+    "articulo": "332",
+    "efecto": "interpretado",
+    "detalle": "Las reglas de la Ley 32130 sobre la investigación preliminar valen si se leen así: la Policía investiga, pero el Ministerio Público conduce desde el inicio, dispone abrir la investigación y puede dar valor, devolver o descartar el informe policial."
+   }
+  ]
+ },
+ {
+  "expediente": "00005-2023-PI/TC",
+  "acumulados": [],
+  "numero": "28/2025",
+  "fecha": "2025-02-07",
+  "url": "https://tc.gob.pe/jurisprudencia/2025/00005-2023-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "156-2004-EF",
+    "articulo": "13-A",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la tasa adicional del 100 %. Lo ya pagado se devuelve o se compensa."
+   }
+  ]
+ },
+ {
+  "expediente": "00012-2022-PI/TC",
+  "acumulados": [
+   "00008-2021-PI/TC"
+  ],
+  "numero": "48/2025",
+  "fecha": "2025-02-07",
+  "url": "https://tc.gob.pe/jurisprudencia/2025/00012-2022-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "1186",
+    "articulo": "4",
+    "efecto": "interpretado",
+    "detalle": "Que el literal c se derogara no significa que el principio de proporcionalidad en el uso de la fuerza por la Policía haya dejado de regir."
+   }
+  ]
+ },
+ {
+  "expediente": "00026-2021-PI/TC",
+  "acumulados": [],
+  "numero": "193/2024",
+  "fecha": "2024-08-01",
+  "url": "https://tc.gob.pe/jurisprudencia/2024/00026-2021-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "LEY",
+    "norma": "27785",
+    "articulo": "11",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la frase «salvo en los casos justificados señalados en las normas reglamentarias» del primer párrafo."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "27785",
+    "articulo": "46",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló las infracciones 6, 24, 25, 26 y 27 y toda referencia a la «grave afectación al servicio público» en las demás. No alcanza a los procedimientos ya concluidos ni a los iniciados antes."
+   }
+  ]
+ },
+ {
+  "expediente": "00030-2021-PI/TC",
+  "acumulados": [],
+  "numero": "47/2023",
+  "fecha": "2023-03-11",
+  "url": "https://tc.gob.pe/jurisprudencia/2023/00030-2021-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "LEY",
+    "norma": "31307",
+    "articulo": "5",
+    "efecto": "interpretado",
+    "detalle": "El Poder Judicial puede crear una comunicación interna para que los jueces demandados se enteren del proceso."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "31307",
+    "articulo": "24",
+    "efecto": "interpretado",
+    "detalle": "La vista en audiencia pública con defensa oral corresponde cuando se vaya a resolver el fondo del asunto y cuando el Pleno lo considere indispensable."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "31307",
+    "articulo": "29",
+    "efecto": "interpretado",
+    "detalle": "El Poder Judicial puede habilitar provisionalmente a juzgados ordinarios si la carga supera a los constitucionales."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "31307",
+    "articulo": "DCF-Segunda",
+    "efecto": "interpretado",
+    "detalle": "El Poder Judicial puede habilitar provisionalmente a juzgados ordinarios si la carga supera a los constitucionales."
+   }
+  ]
+ },
+ {
+  "expediente": "00008-2022-PI/TC",
+  "acumulados": [],
+  "numero": "397/2022",
+  "fecha": "2023-01-05",
+  "url": "https://tc.gob.pe/jurisprudencia/2023/00008-2022-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "LEY",
+    "norma": "30220",
+    "articulo": "17",
+    "efecto": "interpretado",
+    "detalle": "Los miembros del consejo directivo de la Sunedu deben actuar con independencia y sin representar a la institución de la que vienen. Para elegirlos se aplica este artículo y no el 32 del Decreto Legislativo 1451."
+   }
+  ]
+ },
+ {
+  "expediente": "00005-2020-PI/TC",
+  "acumulados": [],
+  "numero": "370/2022",
+  "fecha": "2022-12-03",
+  "url": "https://tc.gob.pe/jurisprudencia/2022/00005-2020-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "LEY",
+    "norma": "27337",
+    "articulo": "75",
+    "efecto": "anulado_en_parte",
+    "detalle": "En el literal h, anuló que la patria potestad se suspenda por el solo hecho de abrirse proceso por delitos de terrorismo."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "28094",
+    "articulo": "6",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la palabra «procesados»: el impedimento para fundar un partido es solo para los condenados por terrorismo o tráfico ilícito de drogas."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "26859",
+    "articulo": "107",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló que el impedimento para postular siga «aun cuando hubieran sido rehabilitadas» en los condenados como autores de terrorismo, apología, tráfico ilícito de drogas o violación sexual."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "26859",
+    "articulo": "113",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló que el impedimento para postular siga «aun cuando hubieran sido rehabilitadas» en los condenados como autores de terrorismo, apología, tráfico ilícito de drogas o violación sexual."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "30220",
+    "articulo": "98",
+    "efecto": "interpretado",
+    "detalle": "El impedimento para postular a las universidades públicas por condena de terrorismo no alcanza a las personas rehabilitadas."
+   }
+  ]
+ },
+ {
+  "expediente": "00024-2018-PI/TC",
+  "acumulados": [
+   "00015-2018-PI/TC"
+  ],
+  "numero": "340/2020",
+  "fecha": "2020-08-15",
+  "url": "https://tc.gob.pe/jurisprudencia/2020/00024-2018-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "LEY",
+    "norma": "26859",
+    "articulo": "107",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló que el impedimento para postular siga «aun cuando hubieran sido rehabilitadas» en los funcionarios condenados por colusión, peculado o corrupción."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "26859",
+    "articulo": "113",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló que el impedimento para postular siga «aun cuando hubieran sido rehabilitadas» en los funcionarios condenados por colusión, peculado o corrupción."
+   }
+  ]
+ },
+ {
+  "expediente": "00018-2015-PI/TC",
+  "acumulados": [],
+  "numero": "207/2020",
+  "fecha": "2020-07-08",
+  "url": "https://tc.gob.pe/jurisprudencia/2020/00018-2015-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "295",
+    "articulo": "2014",
+    "efecto": "interpretado",
+    "detalle": "No basta con mirar el registro: el tercero debe haber actuado con diligencia y prudencia desde que celebró el acto hasta que lo inscribió. Si el dueño original fue víctima de falsificación o suplantación y está en especial vulnerabilidad, el juez debe motivar con más rigor."
+   }
+  ]
+ },
+ {
+  "expediente": "00021-2014-PI/TC",
+  "acumulados": [],
+  "numero": null,
+  "fecha": "2020-03-13",
+  "url": "https://tc.gob.pe/jurisprudencia/2020/00021-2014-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "013-2013-PRODUCE",
+    "articulo": "5",
+    "efecto": "interpretado",
+    "detalle": "El número de trabajadores sigue siendo obligatorio para distinguir micro, pequeña y mediana empresa, aunque el artículo solo hable de ventas."
+   },
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "013-2013-PRODUCE",
+    "articulo": "51",
+    "efecto": "interpretado",
+    "detalle": "«Permanente» significa que el régimen laboral especial existe de forma estable, no que una empresa pueda quedarse en él para siempre."
+   }
+  ]
+ },
+ {
+  "expediente": "00025-2013-PI/TC",
+  "acumulados": [
+   "00003-2014-PI/TC",
+   "00008-2014-PI/TC",
+   "00017-2014-PI/TC"
+  ],
+  "numero": null,
+  "fecha": "2016-05-04",
+  "url": "https://tc.gob.pe/jurisprudencia/2016/00025-2013-AI%2000003-2014-AI%2000008-2014-AI%2000017-2014-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "LEY",
+    "norma": "30057",
+    "articulo": "31",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló que la compensación económica no fuera materia de negociación. El texto ya es el que dejó la sentencia."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "30057",
+    "articulo": "49",
+    "efecto": "interpretado",
+    "detalle": "En el literal g, la condena por delito culposo solo termina el vínculo si tiene que ver con la actividad del servidor y supera los tres meses de prisión efectiva."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "30057",
+    "articulo": "85",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la palabra «prevaricación» del literal h. El texto ya es el que dejó la sentencia."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "30057",
+    "articulo": "DCF-Primera",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la exclusión de los obreros regionales y municipales y del personal del BCR, el Congreso, la Sunat, la SBS y la Contraloría. El texto ya es el que dejó la sentencia."
+   }
+  ]
+ },
+ {
+  "expediente": "00014-2014-PI/TC",
+  "acumulados": [
+   "00016-2014-PI/TC",
+   "00019-2014-PI/TC",
+   "00007-2015-PI/TC"
+  ],
+  "numero": null,
+  "fecha": "2015-11-14",
+  "url": "https://tc.gob.pe/jurisprudencia/2015/00014-2014-AI%2000016-2014-AI%2000019-2014-AI%2000007-2015-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "LEY",
+    "norma": "30220",
+    "articulo": "DCT-Tercera",
+    "efecto": "interpretado",
+    "detalle": "Los cinco años para que los docentes se adecúen se cuentan desde que se publicó esta sentencia."
+   }
+  ]
+ },
+ {
+  "expediente": "00022-2011-PI/TC",
+  "acumulados": [],
+  "numero": null,
+  "fecha": "2015-08-22",
+  "url": "https://tc.gob.pe/jurisprudencia/2015/00022-2011-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "1095",
+    "articulo": "3",
+    "efecto": "interpretado",
+    "detalle": "«Grupo hostil» se lee como «grupo armado» en el sentido de los Convenios de Ginebra y su Protocolo II."
+   }
+  ]
+ },
+ {
+  "expediente": "00021-2012-PI/TC",
+  "acumulados": [
+   "00008-2013-PI/TC",
+   "00009-2013-PI/TC",
+   "00010-2013-PI/TC",
+   "00013-2013-PI/TC"
+  ],
+  "numero": null,
+  "fecha": "2015-04-24",
+  "url": "https://tc.gob.pe/jurisprudencia/2015/00021-2012-AI%2000008-2013-AI%2000009-2013-AI%2000010-2013-AI%2000013-2013-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "LEY",
+    "norma": "29944",
+    "articulo": "18",
+    "efecto": "anulado_en_parte",
+    "detalle": "El literal d quedó con el contenido que se lee, y se refiere a actos de violencia con sentencia penal condenatoria firme."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "29944",
+    "articulo": "44",
+    "efecto": "interpretado",
+    "detalle": "La separación preventiva del profesor exige una resolución motivada, razonable y no arbitraria."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "29944",
+    "articulo": "71",
+    "efecto": "interpretado",
+    "detalle": "La licencia sindical del literal a.9 se lee conforme al Convenio 151 de la OIT."
+   }
+  ]
+ },
+ {
+  "expediente": "00015-2013-PI/TC",
+  "acumulados": [],
+  "numero": null,
+  "fecha": "2014-05-23",
+  "url": "https://www.tc.gob.pe/jurisprudencia/2014/00015-2013-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "LEY",
+    "norma": "29248",
+    "articulo": "78",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la multa del 50 % de la UIT del numeral 9. Queda la suspensión de los efectos legales del DNI."
+   }
+  ]
+ },
+ {
+  "expediente": "00033-2010-PI/TC",
+  "acumulados": [],
+  "numero": null,
+  "fecha": "2012-04-11",
+  "url": "https://tc.gob.pe/jurisprudencia/2012/00033-2010-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "020-2014-SA",
+    "articulo": "31",
+    "efecto": "interpretado",
+    "detalle": "Donde dice que las enfermedades de alto costo fuera del PEAS «pueden ser» financiadas por el Fissal se lee que lo son, para los regímenes subsidiado y semicontributivo."
+   }
+  ]
+ },
+ {
+  "expediente": "00002-2010-PI/TC",
+  "acumulados": [],
+  "numero": null,
+  "fecha": "2010-09-20",
+  "url": "https://tc.gob.pe/jurisprudencia/2010/00002-2010-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "1057",
+    "articulo": "1",
+    "efecto": "interpretado",
+    "detalle": "El contrato administrativo de servicios es un régimen especial de contratación laboral para el sector público."
+   }
+  ]
+ },
+ {
+  "expediente": "00002-2006-PI/TC",
+  "acumulados": [],
+  "numero": null,
+  "fecha": "2007-08-12",
+  "url": "https://tc.gob.pe/jurisprudencia/2007/00002-2006-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "133-2013-EF",
+    "articulo": "DT-Décimo Sétima",
+    "efecto": "anulado",
+    "detalle": "Es la disposición transitoria única de la Ley 28647, anulada por completo."
+   }
+  ]
+ },
+ {
+  "expediente": "00006-2006-PI/TC",
+  "acumulados": [],
+  "numero": null,
+  "fecha": "2006-07-20",
+  "url": "https://tc.gob.pe/jurisprudencia/2006/00006-2006-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "52",
+    "articulo": "81",
+    "efecto": "anulado_en_parte",
+    "detalle": "En el segundo párrafo, anuló la frase «conforme a lo normado en la Ley de Organización, Funciones y Competencia de la Jurisdicción Especializada en Materia Penal Militar Policial», que el texto todavía muestra."
+   }
+  ]
+ },
+ {
+  "expediente": "00004-2006-PI/TC",
+  "acumulados": [],
+  "numero": null,
+  "fecha": "2006-04-21",
+  "url": "https://tc.gob.pe/jurisprudencia/2006/00004-2006-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO SUPREMO",
+    "norma": "017-93-JUS",
+    "articulo": "30",
+    "efecto": "anulado_en_parte",
+    "detalle": "En el último párrafo, anuló desde «cuya conformación y Presidencia» hasta el final, que el texto todavía muestra."
+   }
+  ]
+ },
+ {
+  "expediente": "00050-2004-AI/TC",
+  "acumulados": [
+   "00051-2004-AI/TC",
+   "00004-2005-PI/TC",
+   "00007-2005-PI/TC",
+   "00009-2005-PI/TC"
+  ],
+  "numero": null,
+  "fecha": "2005-06-12",
+  "url": "https://tc.gob.pe/jurisprudencia/2005/00050-2004-AI%2000051-2004-AI%2000004-2005-AI%2000007-2005-AI%2000009-2005-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "CONSTITUCION POLITICA DEL PERU",
+    "norma": "1993",
+    "articulo": "DT-Primera",
+    "efecto": "interpretado",
+    "detalle": "Todo lo que se ahorre con las nuevas reglas de pensiones debe destinarse a mejorar la seguridad social."
+   },
+   {
+    "tipo": "DECRETO LEY",
+    "norma": "19990",
+    "articulo": "54",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló parte de la redacción anterior. El texto ya es el que dejó la sentencia."
+   },
+   {
+    "tipo": "DECRETO LEY",
+    "norma": "19990",
+    "articulo": "56",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló parte de la redacción anterior. El texto ya es el que dejó la sentencia."
+   },
+   {
+    "tipo": "DECRETO LEY",
+    "norma": "19990",
+    "articulo": "57",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló parte de la redacción anterior. El texto ya es el que dejó la sentencia."
+   }
+  ]
+ },
+ {
+  "expediente": "00023-2003-AI/TC",
+  "acumulados": [],
+  "numero": null,
+  "fecha": "2005-01-07",
+  "url": "https://tc.gob.pe/jurisprudencia/2004/00023-2003-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "52",
+    "articulo": "64",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló el segundo párrafo, sobre los fiscales de la justicia militar, que el texto todavía muestra."
+   }
+  ]
+ },
+ {
+  "expediente": "00009-2001-AI/TC",
+  "acumulados": [],
+  "numero": null,
+  "fecha": "2002-02-02",
+  "url": "https://tc.gob.pe/jurisprudencia/2002/00009-2001-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "LEY",
+    "norma": "27153",
+    "articulo": "DT-Primera",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló la frase «máximo de 120 (ciento veinte) días calendario», que el texto todavía muestra."
+   },
+   {
+    "tipo": "LEY",
+    "norma": "27153",
+    "articulo": "DT-Segunda",
+    "efecto": "anulado",
+    "detalle": "La disposición no tiene efecto."
+   }
+  ]
+ },
+ {
+  "expediente": "00002-2001-AI/TC",
+  "acumulados": [],
+  "numero": null,
+  "fecha": "2001-04-05",
+  "url": "https://tc.gob.pe/jurisprudencia/2001/00002-2001-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "LEY",
+    "norma": "26859",
+    "articulo": "191",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló el segundo párrafo. Solo queda prohibido difundir información sobre la votación antes de la hora de cierre."
+   }
+  ]
+ },
+ {
+  "expediente": "00018-1996-I/TC",
+  "acumulados": [],
+  "numero": null,
+  "fecha": "1997-05-13",
+  "url": "https://tc.gob.pe/jurisprudencia/1997/00018-1996-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "DECRETO LEGISLATIVO",
+    "norma": "295",
+    "articulo": "337",
+    "efecto": "anulado_en_parte",
+    "detalle": "Para la sevicia y la conducta deshonrosa ya no cuentan la educación, la costumbre ni la conducta de los cónyuges: el artículo solo vale para la injuria grave."
+   }
+  ]
+ },
+ {
+  "expediente": "00006-1996-I/TC",
+  "acumulados": [],
+  "numero": null,
+  "fecha": "1997-03-07",
+  "url": "https://tc.gob.pe/jurisprudencia/1997/00006-1996-AI.pdf",
+  "efectos": [
+   {
+    "tipo": "RESOLUCION MINISTERIAL",
+    "norma": "010-93-JUS",
+    "articulo": "648",
+    "efecto": "anulado_en_parte",
+    "detalle": "Anuló el inciso 1, que hacía inembargables todos los bienes del Estado. Solo lo son los de dominio público (Constitución, art. 73)."
+   }
+  ]
+ }
+]

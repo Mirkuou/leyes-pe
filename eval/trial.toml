@@ -1,0 +1,87 @@
+# Aquí se mide cuántos de los artículos clave llegan, no si llega alguno.
+[[pregunta]]
+id = 1
+pregunta = "¿Cuáles son los factores que determinan la transmisión sucesoria en el Perú? EXPLIQUE Y DE UN EJEMPLO"
+dominio = "sucesiones"
+articulos_clave = [
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "660", porque = "La piedra angular, y la que faltó en el intento 1: 'Desde el momento de la muerte de una persona, los bienes, derechos y obligaciones que constituyen la herencia se trasmiten a sus sucesores'. El factor que abre todos los demás." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "815", porque = "Los cinco casos en que la herencia pasa a los herederos legales: sin testamento, testamento nulo o caducado, sin institución de heredero, premoriencia o renuncia del forzoso, y ausencia de forzosos. Es el factor 'hay o no hay testamento'." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "816", porque = "Los órdenes sucesorios: hijos y descendientes (1.o), padres y ascendientes (2.o), cónyuge o integrante sobreviviente de la union de hecho (3.o), y colaterales de 2.o, 3.er y 4.o grado. El cónyuge concurre además con los dos primeros órdenes." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "667", porque = "La indignidad: excluye de la sucesión al autor o cómplice de homicidio doloso contra el causante, al condenado por delito doloso en su agravio, al denunciante calumnioso, al que empleó dolo o violencia sobre el testamento y al que lo destruye o falsifica." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "681", porque = "La representación sucesoria: los descendientes entran en el lugar y grado de su ascendiente 'a recibir la herencia que a éste correspondería si viviese, o la que hubiera renunciado o perdido por indignidad o desheredación'. Es el factor que conecta el 816 con el 667." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "725", porque = "El tercio de libre disposición: 'El que tiene hijos u otros descendientes, o cónyuge, puede disponer libremente hasta del tercio de sus bienes'. El factor que limita cuánto puede mover el testamento del 815." },
+]
+nota = "La pregunta del tren. Mide si la recuperación llega a la ARMAZÓN de una institución y no solo a su artículo más citado; el intento 1 trajo cero de estos seis."
+
+[[pregunta]]
+id = 2
+pregunta = "¿Cuáles son los requisitos de validez del acto jurídico en el Perú y qué ocurre cuando falta alguno? EXPLIQUE Y DE UN EJEMPLO"
+dominio = "contratos"
+articulos_clave = [
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "140", porque = "El artículo eje: define el acto jurídico como 'la manifestación de voluntad destinada a crear, regular, modificar o extinguir relaciones jurídicas' y enumera los cuatro requisitos de validez —plena capacidad de ejercicio, objeto física y jurídicamente posible, fin lícito y forma prescrita bajo sanción de nulidad." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "141", porque = "Qué cuenta como manifestación de voluntad: expresa (oral, escrita, digital, lengua de señas) o tácita, y la regla de que no hay manifestación tácita cuando la ley exige declaración expresa. Sin esto el primer requisito del 140 se queda en la palabra." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "219", porque = "La primera consecuencia de la falta: las causales de nulidad —falta de manifestación de voluntad, objeto imposible o indeterminable, fin ilícito, simulación absoluta, forma omitida bajo sanción de nulidad, y cuando la ley lo declara nulo." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "221", porque = "La segunda, y la que distingue el ensayo bueno del malo: las causales de anulabilidad —capacidad de ejercicio restringida, vicio de error, dolo, violencia o intimidación, simulación relativa que perjudica a tercero, y cuando la ley lo declara anulable." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "1351", porque = "La bajada al contrato: 'El contrato es el acuerdo de dos o más partes para crear, regular, modificar o extinguir una relación jurídica patrimonial'. Es la especie del género que define el 140." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "1352", porque = "El consentimiento como regla y la forma como excepción: 'Los contratos se perfeccionan por el consentimiento de las partes, excepto aquellos que, además, deben observar la forma señalada por la ley bajo sanción de nulidad'. Cierra el cuarto requisito del 140." },
+]
+nota = "Dos artículos de la parte general (140, 141), dos de la patología (219, 221) y dos de la parte de contratos (1351, 1352): mide si la recuperación cruza libros del mismo código o se queda en el capítulo del que copia el léxico."
+
+[[pregunta]]
+id = 3
+pregunta = "¿Por qué causas se extingue el contrato de trabajo en el Perú y qué protección tiene el trabajador frente al despido? EXPLIQUE Y DE UN EJEMPLO"
+dominio = "laboral"
+articulos_clave = [
+  { norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "16", porque = "La lista cerrada de las ocho causas de extinción: fallecimiento, renuncia, término de obra o plazo, mutuo disenso, invalidez absoluta permanente, jubilación, despido y terminación por causa objetiva. Es el índice del ensayo entero." },
+  { norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "22", porque = "La regla de la causa justa para el trabajador de cuatro o más horas, su doble origen —capacidad o conducta— y la carga de la prueba: 'La demostración de la causa corresponde al empleador dentro del proceso Judicial'." },
+  { norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "23", porque = "La rama de la CAPACIDAD: deficiencias físicas, intelectuales, mentales o sensoriales sobrevenidas tras los ajustes razonables, rendimiento deficiente y negativa injustificada a someterse a examen o a cumplir medidas de seguridad." },
+  { norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "24", porque = "La rama de la CONDUCTA, en tres líneas: comisión de falta grave, condena penal por delito doloso e inhabilitación del trabajador." },
+  { norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "25", porque = "Qué es falta grave —'la infracción por el trabajador de los deberes esenciales que emanan del contrato, de tal índole, que haga irrazonable la subsistencia de la relación'— y su catálogo literal. Es el artículo que el dorado ya usa para la consulta 29." },
+  { norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "34", porque = "La bisagra de la protección: el despido por conducta o capacidad no indemniza; el arbitrario —sin causa expresada o no probada en juicio— da derecho a la indemnización del 38 como ÚNICA reparación; el nulo da reposición, salvo que el trabajador opte por la indemnización." },
+  { norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "38", porque = "La cifra: remuneración y media ordinaria mensual por año completo de servicios, con tope de doce remuneraciones, dozavos y treintavos para las fracciones, y abono solo superado el periodo de prueba." },
+]
+nota = "Siete artículos de UNA sola norma que no es el Código Civil. Mide si la recuperación se queda en el artículo 'despido' o reconstruye la cadena causa -> prueba -> consecuencia."
+
+[[pregunta]]
+id = 4
+pregunta = "¿De qué modos se adquiere la propiedad en el Perú y en qué se diferencia la de bienes muebles de la de inmuebles? EXPLIQUE Y DE UN EJEMPLO"
+dominio = "propiedad"
+articulos_clave = [
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "923", porque = "La definición de la que parte todo: 'La propiedad es el poder jurídico que permite usar, disfrutar, disponer y reivindicar un bien', ejercido en armonía con el interés social y dentro de los límites de la ley." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "947", porque = "La mitad MUEBLE de la asimetría: 'La transferencia de propiedad de una cosa mueble determinada se efectúa con la tradición a su acreedor, salvo disposición legal diferente'." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "949", porque = "La mitad INMUEBLE, y la que sorprende a quien viene de otro ordenamiento: 'La sola obligación de enajenar un inmueble determinado hace al acreedor propietario de él, salvo disposición legal diferente o pacto en contrario'. Sin tradición y sin registro." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "950", porque = "La prescripción adquisitiva de inmueble: posesión continua, pacífica y pública como propietario durante diez años, o cinco con justo título y buena fe. Es el modo ORIGINARIO frente a los derivativos del 947 y el 949." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "951", porque = "Su hermana mueble, con los otros plazos: dos años con buena fe y cuatro sin ella, con la misma posesión continua, pacífica y pública como propietario." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "952", porque = "Cómo se hace valer: quien adquiere por prescripción puede pedir que se le declare propietario, y la sentencia 'es título para la inscripción de la propiedad en el registro respectivo y para cancelar el asiento en favor del antiguo dueño'." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "968", porque = "El otro extremo, que un ensayo sobre modos de adquirir necesita para cerrar: la propiedad se extingue por adquisición del bien por otra persona, destrucción o pérdida total, expropiación y abandono durante veinte años." },
+]
+nota = "El 947 y el 949 son consecutivos y dicen cosas opuestas. Mide si la cobertura trae la PAREJA o solo el miembro que más se parece léxicamente a la pregunta."
+
+[[pregunta]]
+id = 5
+pregunta = "¿Qué impedimentos existen para contraer matrimonio en el Perú y qué consecuencia tiene casarse pese a ellos? EXPLIQUE Y DE UN EJEMPLO"
+dominio = "familia"
+articulos_clave = [
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "241", porque = "Los impedimentos ABSOLUTOS —'No pueden contraer matrimonio'—: los menores de dieciocho años (redacción de la Ley N° 31945, 2023), las personas con capacidad de ejercicio restringida del artículo 44 numeral 9 mientras no manifiesten voluntad, los casados y los consanguíneos." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "242", porque = "Los impedimentos RELATIVOS —'No pueden contraer matrimonio entre sí'—: consanguíneos en línea recta, colaterales de segundo y tercer grado (el tercero dispensable por el juez con motivos graves), afines en línea recta, ciertos afines colaterales, y el adoptante con el adoptado." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "243", porque = "Las PROHIBICIONES ESPECIALES, que no son impedimentos de aptitud sino de oportunidad: el tutor o curador con el menor mientras no se aprueben las cuentas, y el viudo o viuda que no acredite inventario judicial de los bienes de sus hijos." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "248", porque = "Dónde se comprueban antes de casar: la declaración ante el alcalde o el notario, con partidas, prueba de domicilio y certificado médico que acredite no estar incurso en los impedimentos de los artículos 241 inciso 2 y 243 inciso 3." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "274", porque = "La consecuencia grave: las causales de NULIDAD del matrimonio, entre ellas el del casado —con la regla de que si el primer matrimonio se disolvió solo el segundo cónyuge de buena fe puede demandar la invalidación." },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "277", porque = "La consecuencia leve, y la que distingue el ensayo completo: las causales de ANULABILIDAD, con sus plazos de caducidad —el impedimento del 241 inciso 2, el rapto o la retención violenta, y las demás del artículo." },
+]
+nota = "Tres artículos de impedimento y tres de consecuencia. Mide si la recuperación pasa del capítulo que comparte el léxico de la pregunta ('impedimentos') al que contiene la respuesta jurídica ('nulidad', 'anulabilidad')."
+
+[[pregunta]]
+id = 6
+pregunta = "¿Cómo se constituye una sociedad anónima en el Perú y por qué no responden personalmente sus accionistas? EXPLIQUE Y DE UN EJEMPLO"
+dominio = "societario"
+articulos_clave = [
+  { norma_tipo = "LEY", norma_numero = "26887", articulo = "1", porque = "El acto de fondo: 'Quienes constituyen la Sociedad convienen en aportar bienes o servicios para el ejercicio en común de actividades económicas'." },
+  { norma_tipo = "LEY", norma_numero = "26887", articulo = "3", porque = "Las dos modalidades de constitución de la sociedad anónima: simultánea en un solo acto por los socios fundadores, o sucesiva por oferta a terceros mediante el programa de fundación. Las demás formas societarias solo pueden constituirse simultáneamente." },
+  { norma_tipo = "LEY", norma_numero = "26887", articulo = "4", porque = "La pluralidad mínima: cuando menos dos socios, personas naturales o jurídicas, y la disolución de pleno derecho si la pluralidad se pierde y no se reconstituye en seis meses. No es exigible cuando el único socio es el Estado." },
+  { norma_tipo = "LEY", norma_numero = "26887", articulo = "5", porque = "La forma: escritura pública con el pacto social y el estatuto dentro, nombramiento de los primeros administradores, e inscripción obligatoria en el Registro del domicilio de la sociedad." },
+  { norma_tipo = "LEY", norma_numero = "26887", articulo = "6", porque = "El efecto que la inscripción del 5 produce: 'La sociedad adquiere personalidad jurídica desde su inscripción en el Registro y la mantiene hasta que se inscribe su extinción'. Es la premisa de la que sale la irresponsabilidad del 51." },
+  { norma_tipo = "LEY", norma_numero = "26887", articulo = "31", porque = "La regla general del patrimonio: 'El patrimonio social responde por las obligaciones de la sociedad, sin perjuicio de la responsabilidad personal de los socios en aquellas formas societarias que así lo contemplan'." },
+  { norma_tipo = "LEY", norma_numero = "26887", articulo = "51", porque = "La respuesta literal a la segunda mitad de la pregunta: en la sociedad anónima el capital está representado por acciones nominativas y se integra por aportes de los accionistas, 'quienes no responden personalmente de las deudas sociales'. Y no se admite el aporte de servicios." },
+]
+nota = "El único dominio del juego fuera del Código Civil y del laboral. Mide la cobertura sobre una ley de 481 artículos donde la pregunta usa el mismo vocabulario que decenas de ellos ('sociedad', 'acciones', 'capital')."

@@ -1,0 +1,418 @@
+# Respuestas anotadas leyendo la base, sin usar el buscador que se mide.
+[[consulta]]
+id = 1
+consulta = "artículo 1969 del Código Civil"
+modo = "cita_exacta"
+materia = "civil"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "1969" }]
+nota = "Cláusula general de responsabilidad extracontractual por dolo o culpa. Solo 1 artículo del corpus lleva el número 1969."
+
+[[consulta]]
+id = 2
+consulta = "art. 106 del Código Penal"
+modo = "cita_exacta"
+materia = "penal"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "635", articulo = "106" }]
+nota = "Homicidio simple. 69 artículos del corpus llevan el número 106; la vía de coincidencia exacta les da 1000 a los 69 por igual."
+
+[[consulta]]
+id = 3
+consulta = "artículo 950 del Código Civil"
+modo = "cita_exacta"
+materia = "civil"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "950" }]
+nota = "Prescripción adquisitiva de inmueble. Número único en el corpus."
+
+[[consulta]]
+id = 4
+consulta = "artículo 200 de la Constitución"
+modo = "cita_exacta"
+materia = "constitucional"
+relevantes = [{ norma_tipo = "CONSTITUCION POLITICA DEL PERU", norma_numero = "1993", articulo = "200" }]
+nota = "Garantías constitucionales. 26 artículos del corpus llevan el número 200."
+
+[[consulta]]
+id = 5
+consulta = "artículo 2 de la Constitución Política del Perú"
+modo = "cita_exacta"
+materia = "constitucional"
+relevantes = [{ norma_tipo = "CONSTITUCION POLITICA DEL PERU", norma_numero = "1993", articulo = "2" }]
+nota = "Derechos fundamentales de la persona. 288 artículos del corpus llevan el número 2: es la cita más frecuente del derecho peruano y el peor caso para la vía de número exacto."
+
+[[consulta]]
+id = 6
+consulta = "artículo 188 del Código Penal"
+modo = "cita_exacta"
+materia = "penal"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "635", articulo = "188" }]
+nota = "Robo. 29 artículos del corpus llevan el número 188."
+
+[[consulta]]
+id = 7
+consulta = "artículo 2001 del Código Civil"
+modo = "cita_exacta"
+materia = "civil"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "2001" }]
+nota = "Plazos de prescripción extintiva. Número único en el corpus."
+
+[[consulta]]
+id = 8
+consulta = "artículo VII del Título Preliminar del Código Civil"
+modo = "cita_exacta"
+materia = "civil"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "VII" }]
+nota = "Iura novit curia. Numeral romano: comprueba la rama de `PATRON_REFERENCIA_EXPLICITA` que acepta [IVXLCDM]. 22 artículos del corpus llevan el número VII."
+
+[[consulta]]
+id = 9
+consulta = "artículo 268 del Código Procesal Penal"
+modo = "cita_exacta"
+materia = "procesal_penal"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "957", articulo = "268" }]
+nota = "Presupuestos materiales de la prisión preventiva. 15 artículos del corpus llevan el número 268."
+
+[[consulta]]
+id = 10
+consulta = "artículo 923 del Código Civil"
+modo = "cita_exacta"
+materia = "civil"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "923" }]
+nota = "Definición de propiedad. Número único en el corpus."
+
+[[consulta]]
+id = 11
+consulta = "artículo 139 de la Constitución"
+modo = "cita_exacta"
+materia = "constitucional"
+relevantes = [{ norma_tipo = "CONSTITUCION POLITICA DEL PERU", norma_numero = "1993", articulo = "139" }]
+nota = "Principios y derechos de la función jurisdiccional. 52 artículos del corpus llevan el número 139."
+
+[[consulta]]
+id = 12
+consulta = "artículo 38 de la Ley de Productividad y Competitividad Laboral"
+modo = "cita_exacta"
+materia = "laboral"
+relevantes = [{ norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "38" }]
+nota = "Indemnización por despido arbitrario. 150 artículos del corpus llevan el número 38; la cita nombra la norma en prosa, no por su número oficial, que es como se cita de verdad."
+
+[[consulta]]
+id = 13
+consulta = "prescripción adquisitiva de propiedad inmueble"
+modo = "termino_tecnico"
+materia = "civil"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "950" }]
+nota = "Texto leído: 'La propiedad inmueble se adquiere por prescripción mediante la posesión continua, pacífica y pública como propietario durante diez años.'"
+
+[[consulta]]
+id = 14
+consulta = "indemnización por despido arbitrario"
+modo = "termino_tecnico"
+materia = "laboral"
+relevantes = [{ norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "38" }]
+nota = "Texto leído: 'La indemnización por despido arbitrario es equivalente a una remuneración y media ordinaria mensual por cada año completo de servicios...'"
+
+[[consulta]]
+id = 15
+consulta = "falta grave del trabajador como causa justa de despido"
+modo = "termino_tecnico"
+materia = "laboral"
+relevantes = [
+  { norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "25" },
+  { norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "24" },
+]
+nota = "El 25 define falta grave y enumera los supuestos; el 24 la lista como causa justa relacionada con la conducta. Los dos responden."
+
+[[consulta]]
+id = 16
+consulta = "período de prueba y protección contra el despido arbitrario"
+modo = "termino_tecnico"
+materia = "laboral"
+relevantes = [{ norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "10" }]
+nota = "Texto leído: 'El período de prueba es de tres meses, a cuyo término el trabajador alcanza derecho a la protección contra el despido arbitrario.'"
+
+[[consulta]]
+id = 17
+consulta = "presupuestos materiales de la prisión preventiva"
+modo = "termino_tecnico"
+materia = "procesal_penal"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "957", articulo = "268" }]
+nota = "Texto leído: epígrafe 'Presupuestos materiales' + 'podrá dictar mandato de prisión preventiva'."
+
+[[consulta]]
+id = 18
+consulta = "detención policial en flagrante delito"
+modo = "termino_tecnico"
+materia = "procesal_penal"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "957", articulo = "259" }]
+nota = "Texto leído: 'La Policía Nacional del Perú detiene, sin mandato judicial, a quien sorprenda en flagrante delito.'"
+
+[[consulta]]
+id = 19
+consulta = "responsabilidad por el ejercicio de una actividad riesgosa o peligrosa"
+modo = "termino_tecnico"
+materia = "civil"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "1970" }]
+nota = "Texto leído: 'Aquel que mediante un bien riesgoso o peligroso, o por el ejercicio de una actividad riesgosa o peligrosa, causa un daño a otro, está obligado a repararlo.'"
+
+[[consulta]]
+id = 20
+consulta = "causales de disolución de la sociedad"
+modo = "termino_tecnico"
+materia = "societario"
+relevantes = [{ norma_tipo = "LEY", norma_numero = "26887", articulo = "407" }]
+nota = "Texto leído: epígrafe 'Causas de disolución' + 'La sociedad se disuelve por las siguientes causas:'."
+
+[[consulta]]
+id = 21
+consulta = "requisitos formales del pagaré"
+modo = "termino_tecnico"
+materia = "cambiario"
+relevantes = [{ norma_tipo = "LEY", norma_numero = "27287", articulo = "158" }]
+nota = "Texto leído: 'Contenido del Pagaré. 158.1 El Pagaré debe contener: a) La denominación de Pagaré; ...'."
+
+[[consulta]]
+id = 22
+consulta = "idoneidad de los productos y servicios ofrecidos por el proveedor"
+modo = "termino_tecnico"
+materia = "consumidor"
+relevantes = [
+  { norma_tipo = "LEY", norma_numero = "29571", articulo = "19" },
+  { norma_tipo = "LEY", norma_numero = "29571", articulo = "20" },
+]
+nota = "El 19 impone la obligación de idoneidad; el 20 define cómo se determina comparando con las garantías. Los dos responden."
+
+[[consulta]]
+id = 23
+consulta = "cómputo del término prescriptorio de la deuda tributaria"
+modo = "termino_tecnico"
+materia = "tributario"
+relevantes = [{ norma_tipo = "DECRETO SUPREMO", norma_numero = "133-2013-EF", articulo = "44" }]
+nota = "Texto leído: 'CÓMPUTO DE LOS PLAZOS DE PRESCRIPCIÓN. El término prescriptorio se computará: ...'. El ancla se puso en el 44 porque el art. 43 NO existía como fila: su encabezado llevaba el marcador de nota numerado del editor y la ingesta no lo veía. Desde que lo ve, el 43 existe con su 'PLAZOS DE PRESCRIPCIÓN' y el 44 se quedó en sus 1.879 caracteres —los 7.260 que arrastraba eran los artículos 45 a 49—. El ancla se deja en el 44 a propósito: la consulta pregunta por el CÓMPUTO, que es lo que dice el 44, y mover el juego dorado al medir un cambio es cómo se fabrica una mejora."
+
+[[consulta]]
+id = 24
+consulta = "tenencia compartida de los hijos"
+modo = "termino_tecnico"
+materia = "familia"
+relevantes = [{ norma_tipo = "LEY", norma_numero = "27337", articulo = "81" }]
+nota = "Texto leído: epígrafe 'Tenencia compartida' + 'Cuando los padres estén separados de hecho, la tenencia de los niños, niñas o adolescentes es asumida por ambos padres...'."
+
+[[consulta]]
+id = 25
+consulta = "confesión sincera y reducción de la pena por debajo del mínimo legal"
+modo = "termino_tecnico"
+materia = "procesal_penal"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "957", articulo = "161" }]
+nota = "Texto leído: 'Efecto de la confesión sincera. El juez puede disminuir prudencialmente la pena hasta en una tercera parte por debajo del mínimo legal...'."
+
+[[consulta]]
+id = 26
+consulta = "obligaciones del empleador en seguridad y salud en el trabajo"
+modo = "termino_tecnico"
+materia = "laboral"
+relevantes = [{ norma_tipo = "LEY", norma_numero = "29783", articulo = "49" }]
+nota = "Texto leído: 'Obligaciones del empleador. El empleador, entre otras, tiene las siguientes obligaciones: a) Garantizar la seguridad y la salud de los trabajadores...'."
+
+[[consulta]]
+id = 27
+consulta = "órdenes sucesorios y herederos legales"
+modo = "termino_tecnico"
+materia = "civil"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "816" }]
+nota = "Texto leído: 'Órdenes sucesorios. Son herederos del primer orden, los hijos y demás descendientes; del segundo orden, los padres...'."
+
+[[consulta]]
+id = 28
+consulta = "garantías constitucionales hábeas corpus y acción de amparo"
+modo = "termino_tecnico"
+materia = "constitucional"
+relevantes = [{ norma_tipo = "CONSTITUCION POLITICA DEL PERU", norma_numero = "1993", articulo = "200" }]
+nota = "Texto leído: 'Son garantías constitucionales: 1. La Acción de Hábeas Corpus... 2. La Acción de Amparo...'. Cuidado: no lleva la palabra 'artículo' seguida de número, así que NO activa la vía de coincidencia exacta."
+
+[[consulta]]
+id = 29
+consulta = "si falto tres días seguidos al trabajo, ¿me pueden despedir?"
+modo = "lenguaje_natural"
+materia = "laboral"
+relevantes = [{ norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "25" }]
+nota = "El literal h) del art. 25 dice 'El abandono de trabajo por más de tres días consecutivos, las ausencias injustificadas por más de cinco días...'. El ciudadano dice 'faltar'; la ley dice 'abandono' y 'ausencias injustificadas'."
+
+[[consulta]]
+id = 30
+consulta = "me botaron del trabajo sin explicarme nada, ¿cuánta plata me tienen que dar?"
+modo = "lenguaje_natural"
+materia = "laboral"
+relevantes = [{ norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "38" }]
+nota = "El art. 38 fija la indemnización por despido arbitrario. Cero vocabulario compartido: la ley no dice 'botar' ni 'plata', dice 'indemnización' y 'remuneración'."
+
+[[consulta]]
+id = 31
+consulta = "¿cuánto tiempo tengo para reclamar ante un juez si me sacaron del trabajo?"
+modo = "lenguaje_natural"
+materia = "laboral"
+relevantes = [{ norma_tipo = "DECRETO SUPREMO", norma_numero = "003-97-TR", articulo = "36" }]
+nota = "Texto leído: 'El plazo para accionar judicialmente en los casos de nulidad de despido, despido arbitrario y hostilidad caduca a los treinta días naturales de producido el hecho.' El usuario dice 'reclamar ante un juez'; la ley dice 'accionar judicialmente' y 'caduca'."
+
+[[consulta]]
+id = 32
+consulta = "¿cuántos días de vacaciones me tocan al año?"
+modo = "lenguaje_natural"
+materia = "laboral"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "713", articulo = "10" }]
+nota = "Texto leído: 'El trabajador tiene derecho a treinta días calendario de descanso vacacional por cada año completo de servicios.' Caso medio: 'vacaciones' y 'vacacional' comparten lexema, pero la ley no usa el sustantivo."
+
+[[consulta]]
+id = 33
+consulta = "estoy embarazada, ¿cuántos días me dan de descanso antes y después de dar a luz?"
+modo = "lenguaje_natural"
+materia = "laboral"
+relevantes = [{ norma_tipo = "LEY", norma_numero = "26644", articulo = "1" }]
+nota = "Texto leído: 'es derecho de la trabajadora gestante gozar de 49 días de descanso prenatal y 49 días de descanso postnatal'. El usuario dice 'embarazada' y 'dar a luz'; la ley dice 'gestante' y 'alumbramiento'."
+
+[[consulta]]
+id = 34
+consulta = "el perro de mi vecino me mordió en la calle, ¿quién tiene que pagar?"
+modo = "lenguaje_natural"
+materia = "civil"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "1979" }]
+nota = "Texto leído: 'El dueño de un animal o aquel que lo tiene a su cuidado debe reparar el daño que éste cause...'. Caso duro: ni 'perro', ni 'mordió', ni 'vecino', ni 'pagar' están en el artículo."
+
+[[consulta]]
+id = 35
+consulta = "se desprendió un pedazo de la fachada del edificio de al lado y aplastó mi auto"
+modo = "lenguaje_natural"
+materia = "civil"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "1980" }]
+nota = "Texto leído: 'El dueño de un edificio es responsable del daño que origine su caída, si ésta ha provenido por falta de conservación o de construcción.' Comparte 'edificio'; nada más."
+
+[[consulta]]
+id = 36
+consulta = "compré una refrigeradora nueva y llegó malograda, ¿me la tienen que cambiar?"
+modo = "lenguaje_natural"
+materia = "consumidor"
+relevantes = [{ norma_tipo = "LEY", norma_numero = "29571", articulo = "97" }]
+nota = "Texto leído: 'Los consumidores tienen derecho a la reparación o reposición del producto... c. Cuando el producto, por sus deficiencias de fabricación... no sea apto para el uso al cual está destinado.' El usuario dice 'malograda' y 'cambiar'; la ley dice 'deficiencias' y 'reposición'."
+
+[[consulta]]
+id = 37
+consulta = "mi papá falleció y no dejó testamento, ¿quiénes se quedan con sus bienes?"
+modo = "lenguaje_natural"
+materia = "civil"
+relevantes = [
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "816" },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "660" },
+]
+nota = "El 816 fija los órdenes sucesorios (quiénes heredan); el 660 la transmisión de la herencia al morir. El usuario dice 'papá' y 'falleció'; la ley dice 'ascendientes' y 'muerte'."
+
+[[consulta]]
+id = 38
+consulta = "¿qué cosas tiene que cubrir el dinero que se le pasa a un hijo menor de edad?"
+modo = "lenguaje_natural"
+materia = "familia"
+relevantes = [
+  { norma_tipo = "LEY", norma_numero = "27337", articulo = "92" },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "472" },
+]
+nota = "Los dos definen 'alimentos' como sustento, habitación, vestido, educación, asistencia médica y recreación. El usuario nunca dice 'alimentos', que es el término que la ley usa y que en lenguaje corriente significa comida."
+
+[[consulta]]
+id = 39
+consulta = "¿desde qué edad se puede uno casar en el Perú?"
+modo = "lenguaje_natural"
+materia = "civil"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "241" }]
+nota = "Texto leído: 'No pueden contraer matrimonio: 1. Las personas menores de dieciocho años de edad.' Comparte 'edad'; 'casar' y 'contraer matrimonio' no comparten lexema."
+
+[[consulta]]
+id = 40
+consulta = "mi esposo se fue de la casa hace tres años y no volvió, ¿puedo separarme?"
+modo = "lenguaje_natural"
+materia = "civil"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "333" }]
+nota = "Texto leído: causal 5 de separación de cuerpos, 'El abandono injustificado de la casa conyugal por más de dos años continuos'. Comparte 'casa' y 'años'."
+
+[[consulta]]
+id = 41
+consulta = "¿cuántos años de cárcel le dan a alguien que mata a otra persona?"
+modo = "lenguaje_natural"
+materia = "penal"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "635", articulo = "106" }]
+nota = "Texto leído: 'El que mata a otro será reprimido con pena privativa de libertad no menor de seis ni mayor de veinte años.' Caso FÁCIL a propósito: comparte 'mata', 'otro' y 'años'. Se anota solo el 106 (homicidio simple); el 107 y el 108 responden preguntas distintas (parricidio, asesinato)."
+
+[[consulta]]
+id = 42
+consulta = "me quitaron el celular en la calle amenazándome con un cuchillo"
+modo = "lenguaje_natural"
+materia = "penal"
+relevantes = [
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "635", articulo = "188" },
+  { norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "635", articulo = "189" },
+]
+nota = "El 188 tipifica el robo ('empleando violencia contra la persona o amenazándola con un peligro inminente'); el 189 lo agrava 'a mano armada'. El usuario no dice 'robo' ni 'violencia'."
+
+[[consulta]]
+id = 43
+consulta = "alguien me vendió por internet algo que nunca existió y se quedó con mi dinero"
+modo = "lenguaje_natural"
+materia = "penal"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "635", articulo = "196" }]
+nota = "Texto leído: 'El que procura para sí o para otro un provecho ilícito en perjuicio de tercero, induciendo o manteniendo en error al agraviado mediante engaño, astucia, ardid u otra forma fraudulenta...'. El cuerpo del artículo NO contiene la palabra 'estafa'."
+
+[[consulta]]
+id = 44
+consulta = "tengo dos hijos menores, ¿me corresponde algún pago adicional en mi sueldo?"
+modo = "lenguaje_natural"
+materia = "laboral"
+relevantes = [
+  { norma_tipo = "LEY", norma_numero = "25129", articulo = "1" },
+  { norma_tipo = "LEY", norma_numero = "25129", articulo = "2" },
+]
+nota = "El 1 crea la asignación familiar (10% del ingreso mínimo legal); el 2 la condiciona a tener hijos menores de 18 años. El usuario no dice 'asignación familiar' ni 'remuneración'."
+
+[[consulta]]
+id = 45
+consulta = "¿en qué fecha me tienen que depositar la gratificación de julio?"
+modo = "lenguaje_natural"
+materia = "laboral"
+relevantes = [{ norma_tipo = "LEY", norma_numero = "27735", articulo = "5" }]
+nota = "Texto leído: 'Oportunidad de pago. Las gratificaciones serán abonadas en la primera quincena de los meses de julio y de diciembre.' Caso FÁCIL: 'gratificación' es a la vez el término legal y el que usa cualquier trabajador peruano."
+
+[[consulta]]
+id = 46
+consulta = "mi jefe no me deja tomar vacaciones y ya pasó más de un año, ¿qué me corresponde?"
+modo = "lenguaje_natural"
+materia = "laboral"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "713", articulo = "23" }]
+nota = "Texto leído: 'Los trabajadores, en caso de no disfrutar del descanso vacacional dentro del año siguiente a aquél en el que adquieren el derecho, percibirán... c) Una indemnización equivalente a una remuneración...'. El usuario dice 'jefe'; la ley dice 'empleador'."
+
+[[consulta]]
+id = 47
+consulta = "vivo en un terreno hace más de diez años sin ningún papel, ¿puedo quedarme con él?"
+modo = "lenguaje_natural"
+materia = "civil"
+relevantes = [{ norma_tipo = "DECRETO LEGISLATIVO", norma_numero = "295", articulo = "950" }]
+nota = "Mismo artículo que la consulta 13, preguntado por un ciudadano. Comparte 'diez años'; no comparte 'prescripción', 'posesión' ni 'propietario'. El par 13/47 es el contraste directo entre modo técnico y modo natural sobre un artículo idéntico."
+
+[[consulta]]
+id = 48
+consulta = "quiero formar una empresa yo solo, ¿es obligatorio meter a otra persona?"
+modo = "lenguaje_natural"
+materia = "societario"
+relevantes = [{ norma_tipo = "LEY", norma_numero = "26887", articulo = "4" }]
+nota = "Texto leído: 'Pluralidad de socios. La sociedad se constituye cuando menos por dos socios...'. El usuario dice 'empresa' y 'persona'; la ley dice 'sociedad' y 'socios'."
+
+[[consulta]]
+id = 49
+consulta = "me accidenté trabajando y quedé mal de salud, ¿la empresa tiene que responder?"
+modo = "lenguaje_natural"
+materia = "laboral"
+relevantes = [{ norma_tipo = "LEY", norma_numero = "29783", articulo = "53" }]
+nota = "Texto leído: 'Indemnización por daños a la salud en el trabajo. El incumplimiento del empleador del deber de prevención genera la obligación de pagar las indemnizaciones a las víctimas... de los accidentes de trabajo...'. Comparte 'salud' y 'trabajo', que son palabras muy frecuentes en el corpus laboral entero."
+
+[[consulta]]
+id = 50
+consulta = "¿el presidente puede volver a postular apenas termine su periodo?"
+modo = "lenguaje_natural"
+materia = "constitucional"
+relevantes = [{ norma_tipo = "CONSTITUCION POLITICA DEL PERU", norma_numero = "1993", articulo = "112" }]
+nota = "Texto leído: 'El mandato presidencial es de cinco años, no hay reelección inmediata. Transcurrido otro periodo constitucional, como mínimo, el expresidente puede volver a postular...'. Comparte 'postular' y 'periodo'."

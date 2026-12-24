@@ -1,0 +1,43 @@
+# Solo la reescribe `leyes doctor --fijar`.
+[meta]
+fecha = "2026-08-04"
+commit = "95ab5a9"
+
+[valores]
+articulos = 27949
+articulos_derogado = 295
+articulos_modificado = 3631
+articulos_vigente = 24023
+derogaciones_aplicables = 277
+derogaciones_declaradas = 626
+derogaciones_hechos_derogado_condicionado = 1
+derogaciones_hechos_derogado_fila_con_ajenos = 0
+derogaciones_hechos_derogado_parcial = 210
+derogaciones_hechos_derogado_rama_apagada = 0
+derogaciones_hechos_derogado_sujeto_plural = 138
+"embeddings/bge-m3@5617a9f6/ctx" = 27768
+"embeddings/bge-m3@5617a9f6/solo" = 27949
+fechas_vigencia_desde = 3607
+fechas_vigencia_hasta = 276
+hechos = 6165
+hechos_derogado = 626
+hechos_incorporado = 1345
+hechos_modificado = 3967
+hechos_otro = 0
+hechos_rectificado = 161
+hechos_sustituido = 66
+identidades_citables_con_texto = 286
+normas = 22643
+normas_con_texto = 293
+normas_no_identificadas = 7
+relaciones = 44
+relaciones_deroga = 18
+relaciones_modifica = 19
+relaciones_sustituye = 7
+vectores_distintos_del_modelo_activo = 27679
+
+[registrados]
+descartes_por_duplicado_indice = 1167
+descartes_por_duplicado_perdida = 737
+descartes_por_duplicado_sin_clasificar = 40
+descartes_por_duplicado_total = 1944

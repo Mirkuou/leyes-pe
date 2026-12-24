@@ -1,0 +1,1410 @@
+[
+ {
+  "norma": "LEY 29973",
+  "ref": "NL/2531901-5",
+  "motivo": "La Ley 32701 incorpora el art. 62-B, pero entra en vigor el 1 de enero de 2027.",
+  "revisar_desde": "2027-01-01",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 156-2004-EF",
+  "ref": "NL/2531901-5",
+  "motivo": "La Ley 32701 modifica el cuarto párrafo del art. 19 de la Ley de Tributación Municipal, pero entra en vigor el 1 de enero de 2027.",
+  "revisar_desde": "2027-01-01",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 002-2014-MIMP",
+  "ref": "NL/2569489-1",
+  "motivo": "El D.S. 226-2026-EF incorpora el art. 66-B del reglamento, pero entra en vigencia el 1 de enero de 2027.",
+  "revisar_desde": "2027-01-01",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 32069",
+  "ref": "SE/2536338-1",
+  "motivo": "La Ley 32732 cambia el numeral 1 de la primera DCF, pero rige al día siguiente de que se adecúe el reglamento (novena DCF); al 17/12/2026 no consta.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1348",
+  "ref": "NL/2583679-2",
+  "motivo": "El art. 175-A del D. Leg. 1756 rige en cada distrito judicial cuando el Programa Nacional de Centros Juveniles declare el inicio del Programa de Intervención Reforzada (quinta DCF).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "RESOLUCION 200-2001-SUNARP/SN",
+  "ref": "NL/2578028-1",
+  "motivo": "La Resolución 272-2026-SUNARP/SN rige desde el 1 de enero de 2027, salvo los cambios a los arts. 35 y 122 y el nuevo 35-A, que esperan a que SUNARP implemente las funcionalidades informáticas (art. 4).",
+  "revisar_desde": "2027-01-01",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 001-2016-IN",
+  "ref": "NL/2522999-2",
+  "motivo": "El D.S. 006-2026-IN cambia el art. 3 del decreto (conformación de la Comisión Multisectorial). La base solo guarda los artículos del reglamento, que repiten los números del decreto: no hay dónde ponerlo.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 074-90-TR",
+  "ref": "SE/2480386-1",
+  "motivo": "El D.S. 001-2026-PRODUCE aprueba el nuevo TUO de la Ley General de Cooperativas y deroga este salvo el numeral 3 del art. 12 y el art. 73, que es lo que la base conserva.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/2583679-3",
+  "motivo": "La sexta DCF que incorpora el D. Leg. 1757 ya está en la base (DF-Sexta).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 30220",
+  "ref": "NL/2475358-2",
+  "motivo": "La décima cuarta DCF ya está en el PDF consolidado del 2/7/2026.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/2482199-1",
+  "motivo": "El D. Leg. 1708 cambia el art. 230 del Código Procesal Penal; al Código Penal solo lo cita.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1057",
+  "ref": "EX/2476243-1",
+  "motivo": "La Ley 32556 incorpora personal al régimen del D. Leg. 728; no cambia el texto del D. Leg. 1057.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-97-TR",
+  "ref": "EX/2476243-1",
+  "motivo": "La Ley 32556 incorpora personal al régimen del D. Leg. 728; no cambia su texto.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1057",
+  "ref": "NL/2575821-2",
+  "motivo": "Falsa alarma: la página mezcla otra resolución que habla de un contrato CAS.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-97-TR",
+  "ref": "NL/2522602-3",
+  "motivo": "El D.S. 008-2026-TR cambia el reglamento (D.S. 001-96-TR), no el TUO.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2020-MIMP",
+  "ref": "NL/2480387-5",
+  "motivo": "Cargado: el art. 15-A de la Ley 30364 es el art. 16 del TUO, y el art. 10 es el 10 (enmiendas.json).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/409196-1",
+  "motivo": "La Ley 29423 deroga el D. Leg. 927 y modifica el art. 3 de la Ley 28760; no cambia ningún artículo del Código Penal (solo lo nombra en el título de la Ley 28760).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/894394-1",
+  "motivo": "La Ley 29990 modifica el art. 170 del Código de los Niños y Adolescentes, el art. 7-A de la Ley de Conciliación y el art. 7 de la Ley 27939; no cambia el Código Penal.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/947389-1",
+  "motivo": "La Ley 30037 modifica el art. 315 del Código Penal, que la base ya trae en una redacción posterior (D. Leg. 1589, 2023); el «14» pendiente es el artículo 14 de la propia Ley 30037.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/976387-1",
+  "motivo": "El art. 207-D que incorporó la Ley 30076 fue derogado por la Ley 30096 (22/10/2013) y la base no lo trae; el 119-A es del Código Procesal Penal, no del Código Penal.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/1268120-1",
+  "motivo": "El D. Leg. 1180 regula recompensas y no cambia el Código Penal; las cláusulas son del D. Leg. 1181, publicado en la misma página.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/1268120-2",
+  "motivo": "El D. Leg. 1181 incorpora los arts. 108-C y 108-D, que la base ya trae (con redacciones posteriores); no cambia el art. 108 (el «108» sale del corte «108-/D»).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/1331474-1",
+  "motivo": "La Ley 30407 derogó el art. 450-A, que la base ya no trae; sus cambios a los arts. 36 y 206-A ya están con nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/1370638-1",
+  "motivo": "La primera DCM de la Ley 30424 que incorporaba el art. 401-C fue derogada por la única DCD del D. Leg. 1352 (7/1/2017), antes de que la ley entrara en vigencia (1/7/2017).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/1471010-2",
+  "motivo": "Superado: los arts. 153-B, 153-C y 168-B que incorporó el D. Leg. 1323 fueron reubicados por la Ley 31146 (30/3/2021) en los arts. 129-C, 129-H y 129-O, que la base ya trae.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/1754996-1",
+  "motivo": "Superado: el art. 168-B fue reubicado por la Ley 31146 como art. 129-O, que la base ya trae con la multa de la Ley 30924 (y su nota).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/1780053-1",
+  "motivo": "La Ley 30962 (Juegos Panamericanos) no cambia el Código Penal; las cláusulas son de la Ley 30963, publicada en la misma página.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/1780053-2",
+  "motivo": "Superado: los arts. 153-B, 153-D a 153-J, 179-A y 182-A de la Ley 30963 fueron reubicados por la Ley 31146 (30/3/2021) en los arts. 129-C a 129-N, que la base ya trae con nota de la Ley 30963.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/1801519-2",
+  "motivo": "La Ley 30996 modifica la Ley Orgánica de Elecciones; el capítulo II del título XVII (arts. 359-A a 359-C) lo incorpora la Ley 30997 de la misma página, y ya está en la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/2237339-3",
+  "motivo": "Los arts. 268, 284 y 268-A que cambia el D. Leg. 1585 son del Código Procesal Penal; sus cambios al Código Penal (32, 52, 52-B, 57, 62, 208-A, 413-A) ya están en la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 635",
+  "ref": "NL/2246611-10",
+  "motivo": "Superado: el D. Leg. 1611 modifica los arts. 200 y 317, que la base trae en redacciones posteriores (Ley 32183, Ley 32108 y otras); el «2» es el artículo 2 del propio decreto.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 012-2001-PE",
+  "ref": "NL/92597-3",
+  "motivo": "Ya está: el reglamento (norma EP-51-2 de la base) trae el numeral 12.6, el 53.3, la quinta disposición transitoria (DT-Quinta) y la derogación del 76.3 con nota del D.S. 015-2007-PRODUCE; el art. 42 lo sustituyó después el D.S. 007-2009-PRODUCE.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 012-2001-PE",
+  "ref": "NL/499174-6",
+  "motivo": "Superado: el D.S. 008-2010-PRODUCE añadía los numerales 113 a 116 al art. 134, que el D.S. 017-2017-PRODUCE sustituyó por entero; los actuales 113-116 son de 2021. Lo demás cambia el D.S. 002-2010-PRODUCE y el RISPAC.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 012-2001-PE",
+  "ref": "NL/669134-4",
+  "motivo": "Superado: el D.S. 011-2011-PRODUCE añadía los numerales 117 a 122 al art. 134, que el D.S. 017-2017-PRODUCE sustituyó por entero; los actuales 117-122 son del D.S. 018-2021-PRODUCE.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 012-2001-PE",
+  "ref": "NL/1453690-4",
+  "motivo": "El D.S. 024-2016-PRODUCE cambia el tercer párrafo del art. 19 (ya en la base con nota) y el numeral 123 del art. 134 (superado por el D.S. 017-2017-PRODUCE); el «4» es del reglamento del SISESAT.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 012-2001-PE",
+  "ref": "NL/1571497-9",
+  "motivo": "El D.S. 014-2017-PRODUCE trata de la acuicultura (Ley 27460 y D. Leg. 1195); la «segunda disposición transitoria» es la del Reglamento de la Ley General de Acuicultura, no la del reglamento de pesca.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 012-2001-PE",
+  "ref": "NL/1585361-5",
+  "motivo": "Ya está: el D.S. 017-2017-PRODUCE cambia los arts. 131, 134, 138.2 y 145 y deroga el 146 y el 150, todo en la base; el «118» es el artículo 118 de la Constitución.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 012-2001-PE",
+  "ref": "NL/1790853-2",
+  "motivo": "El D.S. 014-2019-MIMP aprueba el Reglamento de la Ley 27942 y cambia el reglamento de inspección del trabajo (D.S. 019-2006-TR, ya con nota en la base), no el reglamento de pesca; el texto de pesca es de otra norma de la misma página.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 012-2001-PE",
+  "ref": "NL/1860058-1",
+  "motivo": "Ya está: la cuarta disposición final que incorpora el D.S. 004-2020-PRODUCE está en la base (DF-Cuarta, con nota), igual que sus demás cambios.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 019-2006-TR",
+  "ref": "NL/1527079-1",
+  "motivo": "Ya está: los cambios del D.S. 007-2017-TR (art. 25 y derogación de un numeral del art. 24) tienen nota en la base; el «118» es el artículo 118 de la Constitución.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 019-2006-TR",
+  "ref": "NL/1853897-9",
+  "motivo": "El D.S. 001-2020-MIMP no cambia el reglamento de inspección; el texto detectado es del D.S. 008-2020-TR de la misma página, cuyos cambios (arts. 4, 8, 17, 18, 21, 21-A, 21-B, 22, 27, 28, 46, 48 y 53) ya están en la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 019-2006-TR",
+  "ref": "NL/1865130-2",
+  "motivo": "Superado: la novena disposición final y transitoria que incorporó el D.S. 010-2020-TR fue sustituida por la tercera DCM del D.S. 004-2021-TR, redacción que ya trae la base (DT-Novena).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 019-2006-TR",
+  "ref": "NL/2096430-8",
+  "motivo": "Ya está: la undécima disposición final y transitoria del D.S. 015-2022-TR está en la base (DT-Undécima), con nota, igual que sus numerales de los arts. 33 y 34.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 016-2009-MTC",
+  "ref": "NL/456742-8",
+  "motivo": "Superado: el D.S. 009-2010-MTC añadía dos párrafos al art. 105, que después sustituyeron el D.S. 006-2025-MTC (artículo entero) y el D.S. 018-2025-MTC (numerales 105.1 y 105.2), redacción que ya trae la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 016-2009-MTC",
+  "ref": "NL/519982-2",
+  "motivo": "La Ley 29559 modifica la Ley 27181 y solo ordena adecuar el Reglamento Nacional de Tránsito en un plazo; no cambia el texto del TUO.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 016-2009-MTC",
+  "ref": "NL/519982-3",
+  "motivo": "La Ley 29560 (competencia notarial) no cambia el Reglamento Nacional de Tránsito; la cláusula es de la Ley 29559, publicada en la misma página.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 016-2009-MTC",
+  "ref": "NL/1775764-3",
+  "motivo": "Ya está: el art. 327 del TUO trae la nota del art. 1 del D.S. 017-2019-MTC (y un cambio posterior de 2024); el «1» no es un artículo que cambie.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 016-2009-MTC",
+  "ref": "EX/1867296-1",
+  "motivo": "Ya está: los cambios del D.S. 012-2020-MTC (arts. 2, 68-A, 138, 147, 154, 215, tabla de infracciones, etc.) tienen nota en la base, y los demás artículos los sustituyó después el D.S. 023-2021-MTC; el «118» es el artículo 118 de la Constitución.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1350",
+  "ref": "NL/2234429-1",
+  "motivo": "Ya está: los arts. 69, 70 y 74 a 77 que incorpora el D. Leg. 1582 están en la base con el mismo texto (solo les falta la nota).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1350",
+  "ref": "NL/2355534-4",
+  "motivo": "La Ley 32205 modifica la disposición complementaria transitoria de la Ley 31678, no el texto del D. Leg. 1350.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1350",
+  "ref": "NL/2468071-1",
+  "motivo": "La Ley 32527 es una ley de delegación de facultades; no cambia el D. Leg. 1350 (los cambios a los arts. 11, 15 y 24 vienen del decreto legislativo dictado con esas facultades, ya en enmiendas.json).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 015-2003-JUS",
+  "ref": "NL/395397-8",
+  "motivo": "Ya está: los arts. 225 y 226 que cambia el D.S. 012-2009-JUS tienen su nota en la base; el «118» es el artículo 118 de la Constitución.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 015-2003-JUS",
+  "ref": "NL/2454898-3",
+  "motivo": "PARCIAL (lo demás va en propuestas-1.json). DUDA en el art. 4: el D.S. 022-2025-JUS cambia el art. 4 del reglamento, pero en la base el «4» es el artículo de refrendo del decreto aprobatorio y el art. 4 del reglamento no figura (chocan los números; tampoco están los arts. 1 y 2 del reglamento): hay que decidir dónde ponerlo. Los arts. 41, 44, 46 y 59 quedan superados por el D. Leg. 1737 (12/2/2026), que la base ya trae.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "CONSTITUCION POLITICA DEL PERU 1993",
+  "ref": "NL/1439097-1",
+  "motivo": "La Ley 30506 es una ley de delegación de facultades legislativas; no modifica la Constitución.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "CONSTITUCION POLITICA DEL PERU 1993",
+  "ref": "EX/1469782-1",
+  "motivo": "El D. Leg. 1318 regula la formación profesional de la PNP; solo cita la Constitución (art. 167), no la modifica.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "CONSTITUCION POLITICA DEL PERU 1993",
+  "ref": "NL/2297823-3",
+  "motivo": "La Ley 32059 autoriza nombramientos de personal; el «108» es la cita del art. 108 de la Constitución (promulgación), que no cambia.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 001-97-TR",
+  "ref": "NL/1379250-1",
+  "motivo": "El D.S. 006-2016-TR adecúa el Reglamento de la Ley de CTS (D.S. 004-97-TR), no el TUO (D.S. 001-97-TR); y su art. 1-A ya está en la base del reglamento con su nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 001-97-TR",
+  "ref": "NL/2397811-1",
+  "motivo": "Ya está: el art. 42 del D. Leg. 650 que cambia la Ley 32322 es el art. 41 del TUO (D.S. 001-97-TR), que la base ya trae con la nota de la Ley 32322.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 001-97-TR",
+  "ref": "NL/2469116-4",
+  "motivo": "El D.S. 007-2025-TR cambia el Reglamento de la Ley de CTS (D.S. 004-97-TR), no el TUO; y sus arts. 14 y 14-A ya están en la base del reglamento con su nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27157",
+  "ref": "NL/2155610-1",
+  "motivo": "La Ley 31696 es una ley de delegación de facultades legislativas; no modifica la Ley 27157.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 28094",
+  "ref": "NL/1592399-1",
+  "motivo": "El art. 40-A que incorporó la Ley 30689 fue derogado por la Ley 31046 (26/9/2020); los demás artículos que tocó tienen cambios posteriores en la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 28094",
+  "ref": "NL/1801519-1",
+  "motivo": "La Ley 30995 no cambia el art. 11: el «11» sale del art. 11-A que incorpora, que la base ya trae (modificado después por la Ley 32058).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "RESOLUCION MINISTERIAL 010-93-JUS",
+  "ref": "NL/1263233-1",
+  "motivo": "El D.S. 003-2015-JUS aprueba el reglamento de la Ley 30229; no modifica el Código Procesal Civil.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 29158",
+  "ref": "NL/1618738-2",
+  "motivo": "La Ley 30731 no modifica la Ley 29158 (LOPE); las cláusulas son de otra norma (reglamento de la Ley 29108) de la misma página.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "RESOLUCION 126-2012-SUNARP-SN",
+  "ref": "NL/2402584-1",
+  "motivo": "Es una resolución que solo dispone publicar un proyecto de modificación del Reglamento General de los Registros Públicos; no cambia nada.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "RESOLUCION 126-2012-SUNARP-SN",
+  "ref": "NL/2432275-1",
+  "motivo": "Es una resolución que solo dispone publicar un proyecto de modificación del Reglamento General de los Registros Públicos; no cambia nada.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 910",
+  "ref": "NL/361124-2",
+  "motivo": "La Ley 29381 modifica el art. 6 de la Ley 28806 (Ley General de Inspección del Trabajo), no el D. Leg. 910, que esa ley derogó.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 012-2011-EM",
+  "ref": "NL/618202-2",
+  "motivo": "El D.S. 005-2011-ED aprueba normas de racionalización de plazas docentes; su derogación es genérica y no toca el D.S. 012-2011-EM.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 26872",
+  "ref": "NL/894394-1",
+  "motivo": "El art. 7-A de la Ley 26872 que tocó la Ley 29990 fue reemplazado después por el D. Leg. 1196 (2015), que la base ya trae.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27269",
+  "ref": "EX/2473466-5",
+  "motivo": "La Ley 32543 modifica la Ley 31665 (ley de prórroga), no el texto de la Ley 27269.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27157",
+  "ref": "NL/2181939-6",
+  "motivo": "Aún no rige: el D. Leg. 1568 deroga el art. 13, el Título III y la DF Tercera de la Ley 27157 «a partir de su vigencia», que llega 180 días después de publicarse su reglamento, y no encontré ese reglamento publicado (solo el proyecto, R.M. 242-2024-VIVIENDA); revisar cuando salga.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27157",
+  "ref": "NL/2245195-2",
+  "motivo": "Aún no rige: el D. Leg. 1595 deroga el Título I de la Ley 27157, pero entra en vigencia 120 días hábiles después de publicarse su reglamento, y no encontré ese reglamento publicado (solo el proyecto, R.M. 417-2024-VIVIENDA); revisar cuando salga.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "RESOLUCION MINISTERIAL 010-93-JUS",
+  "ref": "NL/219810-7",
+  "motivo": "El D. Leg. 1068 (Defensa Jurídica del Estado) no toca el CPC; las cláusulas son del D. Leg. 1069 de la misma página.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "RESOLUCION MINISTERIAL 010-93-JUS",
+  "ref": "NL/219810-8",
+  "motivo": "El D. Leg. 1069 no modifica el art. 692 del CPC: el «692» sale del art. 692-A que incorpora, que la base ya trae (modificado después por la Ley 30201); el resto de sus cambios ya está con nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 050-2001-MTC",
+  "ref": "NL/553471-3",
+  "motivo": "El D.S. 047-2010-MTC modifica el Reglamento de la Ley del Sistema Portuario Nacional (D.S. 003-2004-MTC), no el de Aeronáutica Civil; lo de los arts. 13 y 318 es del D.S. 048-2010-MTC, que la base ya trae.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 050-2001-MTC",
+  "ref": "NL/1837283-4",
+  "motivo": "Ya está: los arts. 173, 177, 182 y los incorporados (11-A, 47-A a 47-C, 327-A, 328-C, etc.) tienen la nota del D.S. 036-2019-MTC; el 327 lo cambió después el D.S. 012-2026-MTC y los arts. 6 y 47 no los toca.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 29158",
+  "ref": "NL/2223880-2",
+  "motivo": "Ya está: la DF Primera de la Ley 29158 tiene la nota de la Ley 31894.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 001-2009-SA",
+  "ref": "NL/332468-2",
+  "motivo": "Ya está: la DCT única que incorpora el D.S. 006-2009-SA figura en la base dentro del «7» con su nota (y la del D.S. 009-2009-SA que la modificó); el párrafo del art. 1 también tiene su nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2022-SA",
+  "ref": "EX/2145473-1",
+  "motivo": "Ya está: la disposición complementaria transitoria única del D.S. 001-2023-SA está en la base con su nota, aunque etiquetada como «DCF-Única» (debería ser DCT-Única).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 009-2002-MINCETUR",
+  "ref": "NL/446284-4",
+  "motivo": "Ya está: la Novena Disposición Transitoria tiene la nota del D.S. 002-2010-MINCETUR.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 010-2003-TR",
+  "ref": "NL/1493143-12",
+  "motivo": "El D.S. 002-2017-TR (Reglamento del Sistema de Inspección del Trabajo) solo cita el TUO de la Ley de Relaciones Colectivas de Trabajo en sus considerandos; no lo modifica.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 021-2019-JUS",
+  "ref": "NL/2186594-2",
+  "motivo": "Ya está: el art. 19 de la Ley 27806 que cambia la Ley 31783 es el art. 22 del TUO (D.S. 021-2019-JUS), que la base trae con su nota, igual que los arts. 6-A y 6-B.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 035-2006-VIVIENDA",
+  "ref": "NL/211708-1",
+  "motivo": "Ya está: los cambios a los arts. 46, 75, 80, 82, 90, 92, 93 y 96 del TUO del Reglamento de la Ley 27157 están en la base (con nota del D.S. 018-2008-VIVIENDA, del mismo día); el «118» es la cita del art. 118 de la Constitución.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 069-2003-EF",
+  "ref": "NL/2350201-1",
+  "motivo": "Ya está: los arts. 7 y 9 tienen la nota del D.S. 245-2024-EF; el «4» es una cita del numeral 4.3, ya modificado por el D.S. 154-2014-EF.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27942",
+  "ref": "NL/1690482-3",
+  "motivo": "Ya está: los arts. 4, 6, 8, 12, 13, 16 y 22 tienen la nota del D. Leg. 1410 y el 5 figura derogado; los arts. 2 y 17 no los toca y «151-A», «154-B» y «176-B» son del Código Penal.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/44396-1",
+  "motivo": "La Ley 28994 modifica el art. 18 del Decreto Legislativo 958 (implementación del CPP), no el Código Procesal Penal (D. Leg. 957).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/358216-1",
+  "motivo": "Ya está: el inciso 6 de la primera disposición final (DF-Primera en la base) ya lleva la nota de la Ley 29372, y el art. 259 está superado por la Ley 29569 (2010) y el D. Leg. 1735 (2026).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/358216-2",
+  "motivo": "La Ley 29373 declara de necesidad pública el Ferrocarril Central; no toca el CPP (las cláusulas son de la Ley 29372, publicada en la misma página, que ya está en la base).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/424851-5",
+  "motivo": "La Ley 29439 modifica el art. 143 del Código Procesal Penal de 1991 (D. Leg. 638), no del D. Leg. 957; el inciso 4 que añade al art. 287 del D. Leg. 957 está superado por el D. Leg. 1229 (2015), que reescribió el artículo.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/447517-2",
+  "motivo": "La Ley 29499 modifica los arts. 135 y 143 del Código Procesal Penal de 1991 (D. Leg. 638), no del D. Leg. 957.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/584624-1",
+  "motivo": "La Ley 29646 (comercio exterior de servicios) no toca el CPP; la cláusula modifica la disposición transitoria única de la Ley 29574 y es de otra ley de la misma página.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/584624-2",
+  "motivo": "La Ley 29647 (beneficios tributarios en Loreto) no toca el CPP; la cláusula modifica la disposición transitoria única de la Ley 29574 y es de otra ley de la misma página.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/976387-1",
+  "motivo": "Los arts. 46, 47, 48, 50, 55, 47-A, 50-A y 55-A que cambia la Ley 30076 son del Código de Ejecución Penal, no del CPP (D. Leg. 957).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/1677448-2",
+  "motivo": "Ya está: la quinta disposición complementaria final que incorpora el D. Leg. 1373 está en la base como DF-Quinta, con su nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/2237339-3",
+  "motivo": "Los arts. 44, 45 y 47 que modifica el D. Leg. 1585 son del Código de Ejecución Penal, no del CPP (D. Leg. 957).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/2310534-1",
+  "motivo": "La Ley 32104 precisa la aplicación del art. 84 del Código Penal; no modifica el CPP.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/2468071-1",
+  "motivo": "La Ley 32527 delega facultades para modificar el CPP; no lo modifica (el «artículo 200» citado es del Código Penal).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2020-MIMP",
+  "ref": "EX/2124493-3",
+  "motivo": "La Ley 31613 modificó el art. 29 de la Ley 30364 (art. 44 del TUO), pero está superado por el D. Leg. 1551 (2023), cuya redacción ya trae la base en el art. 44.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2020-MIMP",
+  "ref": "NL/2162458-1",
+  "motivo": "Ya está: los cambios de la Ley 31715 a los arts. 15, 16, 22, 23-A y 45 de la Ley 30364 están en los arts. 15, 19, 32, 36 y 60 del TUO, con su nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2020-MIMP",
+  "ref": "NL/2172937-6",
+  "motivo": "El D.S. 006-2023-MIMP modifica el reglamento de la Ley 30364 (D.S. 009-2016-MIMP), no el TUO de la ley.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2020-MIMP",
+  "ref": "NL/2173389-1",
+  "motivo": "Ya está: el art. 29 de la Ley 30364 y su sexta DCF, modificados por el D. Leg. 1551, están en el art. 44 y la DCF-Sexta del TUO, con su nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2020-MIMP",
+  "ref": "NL/2212696-1",
+  "motivo": "El D.S. 009-2023-MIMP modifica el reglamento de la Ley 30364 (D.S. 009-2016-MIMP), no el TUO de la ley.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2020-MIMP",
+  "ref": "NL/2387420-5",
+  "motivo": "El D.S. 002-2025-MIMP modifica el reglamento de la Ley 30364 (D.S. 009-2016-MIMP), no el TUO de la ley.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2020-MIMP",
+  "ref": "NL/2403115-1",
+  "motivo": "Ya está: el art. 46 de la Ley 30364 modificado por la Ley 32351 es el art. 61 del TUO, que ya trae la redacción y la nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2020-MIMP",
+  "ref": "NL/2407910-2",
+  "motivo": "El D.S. 004-2025-MIMP modifica el art. 20 del reglamento de la Ley 30364 (D.S. 009-2016-MIMP), no el TUO de la ley.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 26702",
+  "ref": "NL/9664-6",
+  "motivo": "El D. Leg. 965 solo cita el art. 275 de la Ley 26702 (comisiones de confianza) al delimitar el IGV; no lo modifica.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 26702",
+  "ref": "NL/87476-2",
+  "motivo": "La Ley 29064 solo declara que mantienen vigencia las modificaciones de la Ley 27603 a la Ley 26702; no modifica ninguna disposición.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 26702",
+  "ref": "NL/2181044-3",
+  "motivo": "El D.U. 013-2023 solo remite a los regímenes de la Ley 26702 para un régimen temporal (vigente hasta el 30/09/2024); no la modifica.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-2021-JUS",
+  "ref": "NL/2238699-6",
+  "motivo": "El D.S. 010-2023-JUS modifica el Reglamento del Código de Ejecución Penal (D.S. 015-2003-JUS), no el TUO del Código.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-2021-JUS",
+  "ref": "NL/2398238-4",
+  "motivo": "Ya está: los arts. IV, 11.4 y 63 y los nuevos 63-A a 63-D del D. Leg. 654 que cambia la Ley 32330 son en el TUO los arts. IV, 11, 71 y 71-A a 71-D, que ya traen la redacción y la nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-2021-JUS",
+  "ref": "NL/2452952-2",
+  "motivo": "El D.S. 019-2025-JUS modifica el Reglamento del Código de Ejecución Penal (D.S. 015-2003-JUS), no el TUO del Código.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-2021-JUS",
+  "ref": "NL/2454898-3",
+  "motivo": "El D.S. 022-2025-JUS modifica el Reglamento del Código de Ejecución Penal (D.S. 015-2003-JUS), no el TUO del Código.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 017-93-JUS",
+  "ref": "NL/658087-1",
+  "motivo": "La Ley 29717 (ITAN de cooperativas) no toca la LOPJ; la cláusula del art. 189 es de la Ley 29718, publicada en la misma página.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 017-93-JUS",
+  "ref": "NL/658087-2",
+  "motivo": "La Ley 29718 solo dice «modifícase lo dispuesto en el art. 189 del D. Leg. 767 en los términos de la presente Ley» (remuneraciones de jueces vía Ley 28212); no da redacción nueva del artículo, que en el TUO trata del abono de años de formación.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 017-93-JUS",
+  "ref": "NL/658087-3",
+  "motivo": "La Ley 29719 (convivencia sin violencia en colegios) no toca la LOPJ; la cláusula del art. 189 es de la Ley 29718, publicada en la misma página.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 017-93-JUS",
+  "ref": "NL/1109885-1",
+  "motivo": "Ya está: los arts. 155-A a 155-I que incorpora la Ley 30229 están en la base con su nota; el art. 155 no se modifica.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 017-93-JUS",
+  "ref": "EX/2119487-1",
+  "motivo": "Ya está: la Ley 31591 cita los arts. 112 y 144 del D. Leg. 767; en el TUO son los arts. 116 (plenos jurisdiccionales) y 141 (votos conformes), que ya traen la redacción nueva.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 133-2013-EF",
+  "ref": "NL/1465277-1",
+  "motivo": "El D. Leg. 1269 (Régimen MYPE Tributario) no modifica el Código Tributario; la cláusula es del considerando del D. Leg. 1270 (Nuevo RUS), publicado en la misma página.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 133-2013-EF",
+  "ref": "NL/1570954-1",
+  "motivo": "La Ley 30660 añade un párrafo a la primera DCF del D. Leg. 1311, no al TUO del Código Tributario.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 133-2013-EF",
+  "ref": "NL/1671756-2",
+  "motivo": "La Ley 30823 delega facultades para modificar el Código Tributario; no lo modifica.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 133-2013-EF",
+  "ref": "NL/2303674-3",
+  "motivo": "La Ley 32089 delega facultades para modificar el art. 98 del Código Tributario; no lo modifica.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 276",
+  "ref": "NL/2090829-2",
+  "motivo": "La Ley 31536 modifica el art. 6 de la Ley 31436 (créditos suplementarios) para incluir personal del D. Leg. 276; no modifica el D. Leg. 276.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 276",
+  "ref": "EX/2139270-1",
+  "motivo": "La Ley 31657 incorpora personal penitenciario al régimen de la Ley 29709; no modifica el D. Leg. 276.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 011-2006-ED",
+  "ref": "NL/1789945-9",
+  "motivo": "El D.S. 007-2019-MC modifica el D.S. 021-2013-PCM; solo cita en un considerando la modificación del reglamento hecha por el D.S. 007-2017-MC.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 011-2006-ED",
+  "ref": "NL/2327170-4",
+  "motivo": "El D. Leg. 1657 modifica la Ley 28976 y solo ordena adecuar el reglamento de la Ley 28296 por decreto supremo; no lo modifica.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27181",
+  "ref": "NL/1690481-2",
+  "motivo": "Ya está: la tercera DCF (DF-Tercera en la base), el art. 9-A y los numerales 24.8 y 26.3-26.5 del D. Leg. 1406 ya están con su nota (el primer párrafo de la DF-Tercera lo cambia luego el D.U. 019-2020, propuesto aparte).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27181",
+  "ref": "NL/1692078-26",
+  "motivo": "DUDA: el D. Leg. 1451 incorpora el literal g) al art. 15 de la Ley 27181, pero la base no trae el art. 15 (pasa del 14 al 15-A); falta el artículo entero, no solo este literal, y no hay texto donde encajarlo.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 28296",
+  "ref": "NL/562230-1",
+  "motivo": "El D.U. 070-2010 (cese voluntario portuario) no toca la Ley 28296; la cláusula es de una resolución de SENASA de la misma página.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 28296",
+  "ref": "NL/1326107-2",
+  "motivo": "La Ley 30395 deroga el D. Leg. 1198 (convenios de gestión cultural en el art. 6.1) y restituye el texto inicial; la base no trae la redacción del D. Leg. 1198 sino otra posterior (convenios de administración), así que no hay nada que deshacer.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1071",
+  "ref": "NL/219810-9",
+  "motivo": "El D. Leg. 1070 deroga artículos del Código Procesal Civil y de la Ley 26872, no del D. Leg. 1071 (Ley de Arbitraje); los números son del CPC.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1071",
+  "ref": "NL/1848882-3",
+  "motivo": "El D.U. 019-2020 (seguridad vial) no toca la Ley de Arbitraje; la cláusula es del D.U. 020-2020, de la misma página, cuyos cambios ya están en la base con su nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 001-2016-IN",
+  "ref": "NL/1688907-3",
+  "motivo": "El D.S. 008-2018-IN modifica el art. 4 del decreto (funciones de la Comisión Multisectorial), no el art. 4 del reglamento (Principios); la base no trae los arts. 1 y 3-4 del decreto, que chocan en número con los del reglamento.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 001-2016-IN",
+  "ref": "NL/2101451-2",
+  "motivo": "El D.S. 010-2022-IN modifica el art. 3 del decreto (conformación de la Comisión Multisectorial), no el art. 3 del reglamento; la base no trae los arts. 1 y 3-4 del decreto, que chocan en número con los del reglamento.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27972",
+  "ref": "NL/2303674-3",
+  "motivo": "La Ley 32089 delega facultades para modificar la Ley Orgánica de Municipalidades; no la modifica.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 29763",
+  "ref": "NL/1468461-4",
+  "motivo": "Ya está: la décimo tercera DCF que incorpora el D. Leg. 1283 está en la base, aunque mal numerada como «DCF-Tercera» (orden 171); la tercera DCF original no aparece (hueco de orden 161).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 29763",
+  "ref": "NL/1505641-3",
+  "motivo": "La Ley 30548 modifica el art. 2 del D. Leg. 1283 (frutos y semillas), no la Ley 29763.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "RESOLUCION SBS 4143-2019",
+  "ref": "NL/2334162-1",
+  "motivo": "La Resolución SBS 03602-2024 solo difunde en consulta pública un proyecto; no modifica el reglamento.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 973",
+  "ref": "NL/35313-1",
+  "motivo": "El D. Leg. 972 deroga incisos y artículos de la Ley del Impuesto a la Renta («la Ley»), no del D. Leg. 973.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 011-2019-JUS",
+  "ref": "NL/1741112-1",
+  "motivo": "La Ley 30914 (14/02/2019) derogó el art. 14 de la Ley 27584; el TUO aprobado por el D.S. 011-2019-JUS (posterior) ya lo recoge y su art. 14 es otro.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 013-2013-PRODUCE",
+  "ref": "NL/956689-1",
+  "motivo": "La Ley 30056 (julio 2013) es anterior al TUO aprobado por el D.S. 013-2013-PRODUCE (diciembre 2013), que ya incorpora sus cambios; la cláusula deroga la Ley 28304.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 040-99-EM",
+  "ref": "NL/302833-4",
+  "motivo": "El D.S. 004-2009-EM modifica el D.S. 048-2008-EM, no el D.S. 040-99-EM.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 26889",
+  "ref": "NL/584623-1",
+  "motivo": "La Ley 29645 sustituye el inciso d) del art. 71 de la Ley del Impuesto a la Renta («la Ley»), no de la Ley 26889.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 001-2010-AG",
+  "ref": "NL/1536004-4",
+  "motivo": "Ya está: los arts. 131 a 185 que modifica el D.S. 006-2017-AG están en la base con su nota (citado como D.S. 006-2017-MINAGRI); el 11 y el 118 son citas (art. 118 de la Constitución).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 005-2021-MTC",
+  "ref": "NL/2300348-2",
+  "motivo": "Ya está: los cambios del D.S. 014-2024-MTC al reglamento (arts. 3.18, 19, 20, 24 y 26) están en la base con su nota; el «artículo 1» que modifica es del decreto de suspensión temporal, no del D.S. 005-2021-MTC.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27446",
+  "ref": "NL/219811-7",
+  "motivo": "Ya está: la disposición transitoria única y la primera disposición final derogadas por el D. Leg. 1078 figuran en la base como derogadas (DT-Única, DF-Primera).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 29571",
+  "ref": "NL/1468963-7",
+  "motivo": "La cláusula es del D. Leg. 1308 (misma página del diario que el D. Leg. 1307, que modifica el Código Procesal Penal); sus cambios a los arts. 105-126 del Código del Consumidor ya están en la base con nota del D. Leg. 1308.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2013-ED",
+  "ref": "NL/1410176-6",
+  "motivo": "El D.S. 011-2016-MINEDU modifica la DCF Décima Tercera, pero esta fue derogada por el D.S. 012-2018-MINEDU y la base ya lo trae (dentro de DCF-Tercera); lo demás que cambia ya está o fue superado.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2013-ED",
+  "ref": "NL/1522458-5",
+  "motivo": "Ya está: la DCF Novena modificada por el D.S. 005-2017-MINEDU figura con su nota dentro del artículo DCF-Tercera de la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2013-ED",
+  "ref": "NL/1716341-2",
+  "motivo": "Ya está: la derogación de la DCF Décima Tercera por el D.S. 012-2018-MINEDU figura con su nota dentro del artículo DCF-Tercera de la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2013-ED",
+  "ref": "NL/2356543-4",
+  "motivo": "Ya está: la DCT Vigésima Novena del D.S. 016-2024-MINEDU figura con su nota dentro del artículo DCT-Vigésima Octava de la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2013-ED",
+  "ref": "NL/2463987-3",
+  "motivo": "Ya está: la derogación de la DCF Décima por el D.S. 019-2025-MINEDU figura en la base (dentro de DCF-Tercera), y el PDF consolidado recoge todo ese decreto.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-97-TR",
+  "ref": "NL/1513187-1",
+  "motivo": "La Ley 30555 autoriza incorporar personal al régimen del D. Leg. 728; no cambia el texto del TUO.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-97-TR",
+  "ref": "NL/1548425-3",
+  "motivo": "El D.S. 012-2017-TR aprueba el reglamento de la Ley 30555 (incorporación de personal de ESSALUD); no cambia el texto del TUO.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-97-TR",
+  "ref": "NL/2159032-2",
+  "motivo": "La Ley 31703 autoriza incorporar personal al régimen del D. Leg. 728; no cambia el texto del TUO. Lo único que modifica es el art. 2 del D. Leg. 1057 (superado después por la Ley 31991).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-97-TR",
+  "ref": "NL/2193327-5",
+  "motivo": "El D.S. 007-2023-TR aprueba el reglamento de la Ley 31703; no cambia el texto del TUO.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-97-TR",
+  "ref": "EX/2454893-4",
+  "motivo": "La Ley 32489 (SUNARP) autoriza incorporar personal al régimen del D. Leg. 728; no cambia el texto del TUO.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-97-TR",
+  "ref": "NL/2461556-1",
+  "motivo": "La Ley 32504 (Poder Judicial) autoriza incorporar personal al régimen del D. Leg. 728; no cambia el texto del TUO.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-97-TR",
+  "ref": "NL/2466468-2",
+  "motivo": "La Ley 32520 (Migraciones) autoriza incorporar personal al régimen del D. Leg. 728; no cambia el texto del TUO.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-97-TR",
+  "ref": "EX/2473116-1",
+  "motivo": "La Ley 32538 (ANA) autoriza incorporar personal al régimen del D. Leg. 728; no cambia el texto del TUO.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1057",
+  "ref": "EX/2139270-1",
+  "motivo": "La Ley 31657 autoriza incorporar personal penitenciario a la Ley 29709; no cambia el texto del D. Leg. 1057.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1057",
+  "ref": "EX/2454893-4",
+  "motivo": "La Ley 32489 (SUNARP) autoriza incorporar personal al régimen del D. Leg. 728; no cambia el texto del D. Leg. 1057.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1057",
+  "ref": "NL/2458187-1",
+  "motivo": "La Ley 32499 modifica la Ley de Presupuesto 2025 para autorizar nombramientos de personal CAS de salud; no cambia el texto del D. Leg. 1057.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1057",
+  "ref": "NL/2461556-1",
+  "motivo": "La Ley 32504 (Poder Judicial) autoriza incorporar personal al régimen del D. Leg. 728; no cambia el texto del D. Leg. 1057.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1057",
+  "ref": "NL/2466468-2",
+  "motivo": "La Ley 32520 (Migraciones) autoriza incorporar personal al régimen del D. Leg. 728; no cambia el texto del D. Leg. 1057.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 1057",
+  "ref": "EX/2473116-1",
+  "motivo": "La Ley 32538 (ANA) autoriza incorporar personal al régimen del D. Leg. 728; no cambia el texto del D. Leg. 1057.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 30220",
+  "ref": "NL/1406676-1",
+  "motivo": "La Ley 30489 cambia la DCF Tercera, pero la superan la Ley 32074 (en la base) y la Ley 32420 (propuesta aparte).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 30220",
+  "ref": "EX/2278392-1",
+  "motivo": "La Ley 31997 cambia la DCF Tercera, pero la superan la Ley 32074 (en la base) y la Ley 32420 (propuesta aparte).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 30220",
+  "ref": "NL/2282515-3",
+  "motivo": "La Ley 32007 modifica la Ley 29659 (Universidad Nacional Tecnológica de San Juan de Lurigancho); a la Ley Universitaria solo la cita.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27337",
+  "ref": "NL/87526-8",
+  "motivo": "La página mezcla el D. Leg. 990; los arts. 194-A y 206-A están superados: los capítulos III a VII-A del título II del libro IV (arts. 183 a 241), donde iban, los derogó el D. Leg. 1348 (Código de Responsabilidad Penal de Adolescentes, ya en vigor) y la base ya no los trae.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27337",
+  "ref": "NL/87526-9",
+  "motivo": "Superado: los arts. 194-A y 206-A que incorpora el D. Leg. 990 iban en los capítulos III a VII-A del título II del libro IV (arts. 183 a 241), donde iban, los derogó el D. Leg. 1348 (Código de Responsabilidad Penal de Adolescentes, ya en vigor) y la base ya no los trae.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27337",
+  "ref": "NL/1290959-4",
+  "motivo": "Superado: lo que cambia el D. Leg. 1204 (cap. VII y VII-A, arts. 231-A a 231-D) iba en los capítulos III a VII-A del título II del libro IV (arts. 183 a 241), donde iban, los derogó el D. Leg. 1348 (Código de Responsabilidad Penal de Adolescentes, ya en vigor) y la base ya no los trae.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27337",
+  "ref": "NL/1471548-8",
+  "motivo": "Ya está: la base no trae los arts. 183 a 241 del Código, cuyos capítulos III a VII-A derogó el D. Leg. 1348.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 295",
+  "ref": "NL/1328702-1",
+  "motivo": "Ya está: la Ley 30403 deroga el numeral 3 del art. 423 del Código Civil (la base lo trae con su nota); el «74» es del Código de los Niños, también ya derogado en la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 295",
+  "ref": "NL/1328704-1",
+  "motivo": "Falsa alarma: la página de la Ley 30404 (beneficios tributarios) mezcla la Ley 30403, cuya derogación del numeral 3 del art. 423 ya está en la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 295",
+  "ref": "NL/1687393-2",
+  "motivo": "Ya está: el D. Leg. 1384 deroga el numeral 3 del art. 599 y la base ya solo trae los numerales 1 y 2.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 156-2004-EF",
+  "ref": "NL/1468461-6",
+  "motivo": "Falsa alarma: la página mezcla el D. Leg. 1286, cuyo cambio del art. 20 ya está en la base; el «104» es el art. 104 de la Constitución.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 156-2004-EF",
+  "ref": "EX/2027129-2",
+  "motivo": "Ya está: los arts. 7, 14, 30, 33 y 37 que cambia el D. Leg. 1520 tienen su nota en la base; el «art. 2» es la definición del propio decreto.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27809",
+  "ref": "NL/1277319-1",
+  "motivo": "Falsa alarma: la página del D. Leg. 1188 (fondos inmobiliarios) mezcla el D. Leg. 1189; ver el descarte de ese.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 29944",
+  "ref": "NL/2233037-1",
+  "motivo": "La Ley 31923 modifica la Ley 30493 (auxiliares de educación); a la Ley 29944 solo la cita.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 29944",
+  "ref": "NL/2289960-2",
+  "motivo": "La Ley 32031 modifica la Ley 30493 (auxiliares de educación); a la Ley 29944 solo la cita.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 813",
+  "ref": "NL/2468071-1",
+  "motivo": "La Ley 32527 delega facultades para legislar (incorporar los arts. 5-E y 5-F); no cambia el texto. El 5-E ya lo incorporó el D. Leg. 1716 y está en la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 822",
+  "ref": "NL/2468071-1",
+  "motivo": "La Ley 32527 solo delega facultades para incorporar disposiciones en la Ley sobre el Derecho de Autor; no cambia su texto.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 018-2008-JUS",
+  "ref": "NL/714507-6",
+  "motivo": "El D.S. 201-2011-EF modifica el reglamento (D.S. 069-2003-EF), no el TUO de la Ley 26979.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 018-2008-JUS",
+  "ref": "NL/2350201-1",
+  "motivo": "El D.S. 245-2024-EF modifica el reglamento (D.S. 069-2003-EF); los cambios de las Leyes 31370 y 32035 a los arts. 19, 23 y 33-B que cita ya están en la base con su nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 28806",
+  "ref": "NL/347296-2",
+  "motivo": "La Ley 29358 modifica la única DCT de la Ley 29346; no cambia el texto de la Ley 28806.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 28806",
+  "ref": "NL/2403115-3",
+  "motivo": "La Ley 32353 cambia el art. 39, pero entra en vigencia al día siguiente de publicarse su reglamento (novena DCF); no consta ese reglamento en el diario (búsqueda sin resultado) ni en la base al 17/12/2026.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "RESOLUCION 039-2013-SUNARP/SN",
+  "ref": "NL/2327655-1",
+  "motivo": "La Resolución 00135-2024-SUNARP/SN solo dispone publicar un proyecto normativo; no cambia el reglamento.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "RESOLUCION 039-2013-SUNARP/SN",
+  "ref": "NL/2402550-1",
+  "motivo": "La Resolución 00075-2025-SUNARP/SN solo dispone publicar un proyecto normativo; no cambia el reglamento.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEY 19990",
+  "ref": "NL/2090357-4",
+  "motivo": "La Ley 31534 modifica la Ley 27585 (simplificación de solicitudes de pensión); al D. Ley 19990 solo lo cita.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 007-2022-JUS",
+  "ref": "NL/2134812-5",
+  "motivo": "Ya está: la DCT Única que incorpora el D.S. 009-2022-JUS figura en la base (como DCF-Única) y el 13.2 tiene su nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 009-98-TR",
+  "ref": "NL/709973-3",
+  "motivo": "Ya está: los arts. 8, 9, 10, 12, 14 y 15-A tienen la nota del D.S. 017-2011-TR; el art. 15 no lo toca.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 011-92-TR",
+  "ref": "NL/1527079-2",
+  "motivo": "Falsa alarma: la página mezcla el D.S. 009-2017-TR; sus cambios a los arts. 46, 60 y 61-A ya están en la base (60) o superados por el D.S. 014-2022-TR (46 y 61-A).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 014-2013-MTC",
+  "ref": "NL/1848882-7",
+  "motivo": "Ya está: los arts. 23-A a 23-D van en los capítulos incorporados por el D.S. 002-2020-MTC, con su nota en la base; los demás cambios también tienen nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 052-2008-PCM",
+  "ref": "NL/670964-2",
+  "motivo": "Ya está o superado: el art. 16 y la DCF Décimo Segunda tienen la nota del D.S. 070-2011-PCM; las DCF Octava y Décimo Primera las superan los D.S. 155-2022-PCM y 026-2016-PCM; los «4» y «43» son citas.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27153",
+  "ref": "NL/738396-1",
+  "motivo": "La Ley 29829 modifica la primera disposición final de la Ley 27796; no cambia el texto de la Ley 27153.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 29824",
+  "ref": "NL/803855-1",
+  "motivo": "La Ley 29887 modifica el art. 547 del Código Procesal Civil; a la Ley de Justicia de Paz solo la cita.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 29338",
+  "ref": "NL/2324653-8",
+  "motivo": "El D. Leg. 1651 modifica el art. 4 del D. Leg. 1285; no cambia el texto de la Ley de Recursos Hídricos.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 295",
+  "ref": "NL/1947487-1",
+  "motivo": "La Ley 31173 (devolución del FONAVI) solo remite al Código Civil (arts. 1236 y en general); no modifica ningún artículo del Código Civil.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 822",
+  "ref": "NL/1924302-1",
+  "motivo": "Ya está: la base recoge todos los cambios de la Ley 31117 (arts. 2 nums. 52-54, 41 f-g, 43 g-h, 43-A, 43-B) y el inciso VII del 196-B, que en la base va dentro del artículo 196-A, con su nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO LEGISLATIVO 957",
+  "ref": "NL/1961783-1",
+  "motivo": "Ya está: la base trae los numerales 1 y 2 del art. 196 del CPP según la Ley 31212; los arts. 239 y 240 que deroga son del CPP de 1991 (D. Leg. 638), no del D. Leg. 957, y el art. 3 solo dispone la aplicación inmediata de los arts. 195 y 196.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-2021-JUS",
+  "ref": "NL/1984859-2",
+  "motivo": "El D.S. 015-2021-JUS modifica el art. 62 e incorpora el 63-A del Reglamento del Código de Ejecución Penal (D.S. 015-2003-JUS), no el TUO del Código (D.S. 003-2021-JUS).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2020-MIMP",
+  "ref": "NL/1975439-13",
+  "motivo": "El D.S. 016-2021-MIMP modifica artículos e incorpora DCF del Reglamento de la Ley 30364 (D.S. 009-2016-MIMP), no del TUO de la Ley 30364 (D.S. 004-2020-MIMP); los artículos 14, 24, 28… pendientes son del reglamento.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 004-2020-MIMP",
+  "ref": "NL/2055357-3",
+  "motivo": "El D.S. 005-2022-MIMP modifica los arts. 6 y 8 del Reglamento de la Ley 30364 (D.S. 009-2016-MIMP), no del TUO de la Ley 30364 (D.S. 004-2020-MIMP), al que solo cita.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 011-2019-JUS",
+  "ref": "NL/2019189-3",
+  "motivo": "Ya está: el numeral 4 que la Ley 31370 incorpora al art. 24 de la Ley 27584 figura con su nota en el art. 25 del TUO (D.S. 011-2019-JUS), «Proceso Urgente»; los arts. 23 y 33-B que modifica son de la Ley 26979.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 012-2001-PE",
+  "ref": "NL/1887477-5",
+  "motivo": "Ya está: la base trae la Tercera Disposición Final (como DF-Tercera) derogada por el artículo 1 del D.S. 018-2020-PRODUCE, con su nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 013-2013-PRODUCE",
+  "ref": "NL/1890266-2",
+  "motivo": "El D.S. 163-2020-PCM aprueba el TUO de la Ley 28976 y solo reproduce su derogatoria de 2007 de los arts. 38-41 de la Ley 28015 originaria; los arts. 38-41 del TUO de 2013 (D.S. 013-2013-PRODUCE) son otros artículos y siguen vigentes.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 156-2004-EF",
+  "ref": "NL/1890266-2",
+  "motivo": "Ya está: los arts. 71-75 de la Ley de Tributación Municipal figuran en la base derogados por la Novena DFTC de la Ley 28976 (2007); el D.S. 163-2020-PCM (TUO de la Ley 28976) solo reproduce esa derogatoria.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 017-93-JUS",
+  "ref": "NL/1973480-2",
+  "motivo": "Superado por la Ley 31591 (26/10/2022): el art. 144 del D. Leg. 767 que cambia la Ley 31281 equivale al art. 141 del TUO («Votos conformes»), y la base ya lo trae en la redacción posterior de la Ley 31591.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 018-2015-MINAGRI",
+  "ref": "NL/1942702-1",
+  "motivo": "Ya está en lo sustancial: el D.S. 007-2021-MIDAGRI deroga el Título XXVIII (infracciones y sanciones) del Reglamento para la Gestión Forestal y la base ya no lo trae (el articulado acaba en el art. 205 y pasa a las disposiciones); no hay ningún artículo vigente que corregir.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 019-2006-TR",
+  "ref": "NL/1933990-3",
+  "motivo": "Ya está: la Novena (modificada) y la Décima (incorporada) Disposiciones Finales y Transitorias del D.S. 004-2021-TR figuran con su nota en la base como DT-Novena y DT-Décima.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 019-2006-TR",
+  "ref": "NL/2059744-1",
+  "motivo": "Ya está: los literales e) y f) que el D.S. 004-2022-TR incorpora a la Novena Disposición Final y Transitoria figuran con su nota en DT-Novena de la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 029-2018-PCM",
+  "ref": "NL/1899505-1",
+  "motivo": "El D.S. 176-2020-PCM incorpora una tercera DCT al D.S. 168-2020-PCM (el decreto modificatorio), no al Reglamento que regula las Políticas Nacionales (D.S. 029-2018-PCM).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 133-2013-EF",
+  "ref": "NL/2024985-1",
+  "motivo": "La Ley 31380 solo delega facultades al Poder Ejecutivo (entre ellas, para modificar la Norma VII del Código Tributario); no modifica el Código.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 133-2013-EF",
+  "ref": "NL/2032894-1",
+  "motivo": "El D. Leg. 1521 sí modifica la Norma VII del Título Preliminar, pero la base no trae ninguna Norma del Título Preliminar del Código Tributario (y sus primeros artículos chocaron con otros de igual número: el «1», «4» y «5» de la base son de la Ley Penal Tributaria): fallo de ingesta, no de enmienda; el PDF consolidado (25/06/2026) es posterior y debería recogerlo.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 217-2019-EF",
+  "ref": "NL/1942689-4",
+  "motivo": "El D.S. 008-2021-VIVIENDA aprueba el nuevo Reglamento de la Ley 29151 y solo cita la primera DCF y la primera DCT del Reglamento del D. Leg. 1439 (D.S. 217-2019-EF) para fijar cuándo se deroga el capítulo de bienes muebles del reglamento anterior; no modifica el D.S. 217-2019-EF.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 26702",
+  "ref": "NL/1944010-1",
+  "motivo": "El D.U. 037-2021 crea un programa de fortalecimiento patrimonial y fija excepciones y reglas prudenciales temporales (hasta el 31/03/2022) sobre la Ley 26702; no modifica su texto.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27785",
+  "ref": "NL/1974470-1",
+  "motivo": "Ya está: los arts. 11, 45-48, 51, 56-59 y la definición de responsabilidad administrativa funcional de la Novena Disposición Final (en la base, DF-Novena) figuran con la nota de la Ley 31288.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27867",
+  "ref": "NL/19261-6",
+  "motivo": "La Ley 28966 (ejercicio profesional del arquitecto) no toca la Ley Orgánica de Gobiernos Regionales; el candidato sale de la Ley 28968, publicada en la misma página.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27867",
+  "ref": "NL/19261-7",
+  "motivo": "La Ley 28967 solo deroga el D.U. 006-2006; no toca la Ley Orgánica de Gobiernos Regionales (el candidato sale de la Ley 28968, en la misma página).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27867",
+  "ref": "NL/19263-1",
+  "motivo": "Ya está: el literal l) del art. 21 y la Undécima Disposición Transitoria, Complementaria y Final (en la base, DCF-Undécima) figuran con la nota de la Ley 28968.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 27867",
+  "ref": "NL/1938954-1",
+  "motivo": "Ya está: la Décima Disposición Transitoria, Complementaria y Final (en la base, DCF-Décima) figura derogada por la Ley 31145, con su nota.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 28094",
+  "ref": "NL/1871077-1",
+  "motivo": "Superado por la Ley 31357 (31/10/2021): la Cuarta Disposición Transitoria que añadió la Ley 31028 figura en la base (DT-Cuarta) en la redacción posterior de la Ley 31357.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 28094",
+  "ref": "NL/1888147-1",
+  "motivo": "DUDA: la Ley 31046 deroga los arts. 39, 40 y 40-A (este, «Alcance del procedimiento sancionador», incorporado por la Ley 30689); la base no trae ningún 40-A pero sí trae 39, 40 y 41 derogados por la Ley 31046 (los demás cambios de esa ley ya están). Puede ser el 40-A mal numerado como 41 en el PDF o en la ingesta: hay que mirar el PDF consolidado antes de añadir un 40-A derogado o de tocar el 41.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 28094",
+  "ref": "NL/2006943-1",
+  "motivo": "Ya está: el párrafo 34.2, las DT Cuarta y Quinta modificadas y las DT Novena a Duodécima incorporadas por la Ley 31357 figuran con su nota en la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 28094",
+  "ref": "NL/2055357-1",
+  "motivo": "Ya está: los cambios de la Ley 31437 a las DT Novena y Décima y la DT Decimotercera figuran con su nota en la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 28296",
+  "ref": "NL/1958026-3",
+  "motivo": "Superado por la Ley 31770 (05/06/2023): el art. II del Título Preliminar que cambia la Ley 31204 figura en la base en la redacción posterior de la Ley 31770.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "LEY 29972",
+  "ref": "NL/1980284-1",
+  "motivo": "DUDA: la Ley 31335 (segunda DCD) sí deroga entera la Ley 29972 desde 2021, pero en la base «LEY 29972» no está esa ley sino el Reglamento de Comprobantes de Pago de la SUNAT (arts. 1-23, DF y DT): fallo de ingesta (documento equivocado), no se puede anotar la derogación sobre ese texto; hay que corregir la norma en la base.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "RESOLUCION 097-2013-SUNARP/SN",
+  "ref": "NL/1966230-1",
+  "motivo": "Ya está: la Novena Disposición Transitoria figura dejada sin efecto por la Res. 068-2021-SUNARP/SN y los arts. 61, 62, 63, 80 y 147 con su nota; el art. 78 lo trae la base en la redacción posterior de la Res. 00059-2026-SUNARP/SN.",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "RESOLUCION SBS 4143-2019",
+  "ref": "NL/1944831-1",
+  "motivo": "La Quinta DCF que incorpora la Res. SBS 01147-2021 ya está con su nota y el art. 27 está en la redacción posterior de la Res. SBS 1840-2022; la Primera DCT (incorporada en el mismo pasaje) falta, pero la DCF-Quinta de la base acaba en «“DISPOSICIONES COMPLEMENTARIAS», señal de que el PDF sí la trae y se perdió al trocear (hay además un hueco en el orden 42): fallo de ingesta, no de enmienda; además ya se agotó (plazo de adecuación de 360 días desde abril de 2021).",
+  "revisado": "2026-12-17"
+ },
+ {
+  "norma": "DECRETO SUPREMO 003-97-TR",
+  "ref": "NL/2434965-1",
+  "motivo": "Ya está: la Ley 32431 cambia el art. 65 del D. Leg. 728 original, que en este TUO es el art. 29; su literal f) se cargó ahí con su nota. El art. 65 de este TUO trata del contrato intermitente.",
+  "revisado": "2026-12-18"
+ },
+ {
+  "norma": "DECRETO SUPREMO 354-2020-EF",
+  "ref": "NL/1947487-7",
+  "motivo": "El art. 2 del D.S. 086-2021-EF solo cambia la numeración de capítulos y subcapítulos; no toca la redacción de ningún artículo. Sus demás cambios ya están con su nota.",
+  "revisado": "2026-12-18"
+ },
+ {
+  "norma": "LEY 30220",
+  "ref": "NL/2300602-5",
+  "motivo": "La redacción que la Ley 32074 dio a la Tercera Disposición Complementaria Final quedó reemplazada por la de la Ley 32420 (15 de agosto de 2025), que es la cargada.",
+  "revisado": "2026-12-18"
+ },
+ {
+  "norma": "DECRETO SUPREMO 011-2006-ED",
+  "ref": "NL/2357884-8",
+  "motivo": "Ya está: los arts. 28, 28-A-3, 28-A-4, 28-B y 40 se cargaron con su nota. El 28-A que señala el buscador es otro artículo, derogado; confunde «28-A-3» con «28-A».",
+  "revisado": "2026-12-18"
+ },
+ {
+  "norma": "DECRETO SUPREMO 052-2008-PCM",
+  "ref": "NL/1929103-3",
+  "motivo": "Ya está: lo que incorpora son los arts. 1-A y 2-A, que el PDF trae escritos «1A» y «2A» y están en la base desde que el lector los reconoce. El art. 2 de la base es el del decreto que aprueba el reglamento.",
+  "revisado": "2026-12-18"
+ }
+]
